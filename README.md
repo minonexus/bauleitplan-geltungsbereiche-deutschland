@@ -196,6 +196,36 @@ Mit Kooperationspartnern tauschen wir dieselbe Datei mit befüllten Spalten
 aus — je Plan nach der Lizenz seiner Quelle. Was ein Partner zu einem Plan
 bekäme, sagt schon hier `partnerlieferung`.
 
+### Von Hand erfasste Festsetzungen
+
+Für viele Pläne gibt es nur ein PDF. Festsetzungen wie GRZ, GFZ, Zahl der
+Vollgeschosse oder Dachform lesen dann Nutzerinnen und Nutzer von Minonexus aus
+dem Plandokument, und wir prüfen sie, bevor sie gelten. Im Austausch mit
+Partnern stehen sie in `BP_BaugebietsTeilFlaeche` mit `erfassung = erfasst`,
+der Quelle `minonexus:manuell` und der Lizenz CC BY 4.0. Hier im offenen
+Datensatz bleibt die Schicht leer.
+
+Solche Werte geben wir Partnern **unabhängig von der Lizenz des Plans** mit,
+also auch bei `partnerlieferung = nur_verweis` und beim amtlichen Werk. Sie
+stammen nicht aus dem Datensatz der Quelle: Wir haben sie aus der Satzung
+gelesen. Eine GRZ von 0,4 ist eine Tatsache aus einer Satzung, kein Auszug aus
+einer lizenzierten Datei. Das Recht des Datenbankherstellers (§ 87b UrhG) ist
+nach unserer Einschätzung nicht berührt: Wir übernehmen weder eine Datenbank
+noch einen ihrer Teile. Wir lesen einzelne Satzungen, prüfen die Werte und
+ordnen sie unserer eigenen Plan-ID zu.
+
+Drei Grenzen gelten dabei:
+
+- **Die Fläche nur, wo ihre Quelle es erlaubt.** Gilt ein Wert nur an einzelnen
+  Flurstücken und erlaubt deren Lizenz die Weitergabe nicht, geht er ohne
+  Fläche hinaus, mit `plan_id` und Bezeichnung.
+- **Quellen, die eine Genehmigung verlangen,** sehen wir einzeln durch. Bis
+  dahin geben wir auch erfasste Werte ihrer Pläne nicht weiter.
+- **Korrigiert ein Wert einen aus XPlanung,** behält er dessen Quelle und Lizenz.
+
+Ändert sich ein Plan, nachdem wir seine Werte geprüft haben, steht das in
+`pruefung` (`plan_geaendert`, seit wann), bis wir erneut geprüft haben.
+
 ### Kennzeichen `festsetzungen` und XPlanung
 
 | Kennzeichen | XPlanung 6.1 (`BP_BaugebietsTeilFlaeche` bzw. `BP_UeberbaubareGrundstuecksFlaeche`) |
@@ -299,8 +329,11 @@ Mehr in [`CONTRIBUTING.md`](CONTRIBUTING.md).
   nach unserer Auffassung als amtliches Werk nach § 5 UrhG frei; Quellenvermerk mit der Gemeinde als
   Herausgeber. So stehen auch Geltungsbereiche aus Quellen hier, deren
   Lizenzangabe unklar ist oder deren Bedingungen die Nutzung einschränken —
-  vermerkt in `einschraenkung` und in [`QUELLEN.md`](QUELLEN.md). Die Daten
-  dieser Pläne geben wir nicht weiter, auch nicht an Partner.
+  vermerkt in `einschraenkung` und in [`QUELLEN.md`](QUELLEN.md). Den
+  Datensatz dieser Pläne geben wir nicht weiter, auch nicht an Partner.
+  **Ausnahme seit Dezember 2026:** Festsetzungen, die wir von Hand aus dem
+  Plandokument gelesen und geprüft haben, geben wir Partnern auch zu diesen
+  Plänen mit (siehe [Von Hand erfasste Festsetzungen](#von-hand-erfasste-festsetzungen)).
 - **Untersagt**: Hat ein Herausgeber die Nutzung auf unsere Anfrage
   ausdrücklich untersagt, stehen seine Geltungsbereiche nicht hier, auch nicht
   als amtliches Werk. Wer das ist, steht in [`ZUSTIMMUNGEN.md`](ZUSTIMMUNGEN.md).

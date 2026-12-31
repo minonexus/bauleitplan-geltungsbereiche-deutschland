@@ -8,13 +8,13 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `code:BB` | Brandenburg | keine-angabe | 7.889 |
+| `code:BB` | Brandenburg | keine-angabe | 7.922 |
 | `land:BB_SPREE_NEISSE` | Landkreis Spree-Neiße | keine-angabe | 185 |
-| `land:BB_PRIGNITZ` | © Landkreis Prignitz (2026), dl-de/by-2-0 | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 146 |
+| `land:BB_PRIGNITZ` | © Landkreis Prignitz (2026), dl-de/by-2-0 | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 150 |
 | `land:BB_PRIGNITZ_SATZUNGEN` | © Landkreis Prignitz (2026), dl-de/by-2-0 | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 101 |
 | `vg:PEITZ` | Amt Peitz | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 28 |
 | `adapter:nolis_ahrensfelde` | Gemeinde Ahrensfelde | keine-angabe | 14 |
-| `land:BB_DIPLANUNG` | Gemeinden in Brandenburg (DiPlanung) | keine-angabe | 4 |
+| `land:BB_DIPLANUNG` | Gemeinden in Brandenburg (DiPlanung) | keine-angabe | 5 |
 
 ## BE
 
@@ -26,12 +26,12 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `code:BW` | Baden-Württemberg | keine-angabe | 28.649 |
-| `stadt:STUTTGART` | Stadt Stuttgart, Amt für Stadtplanung und Wohnen (CC BY 4.0) | [cc-by-4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | 3.308 |
-| `land:BW_ALB_DONAU` | Landratsamt Alb-Donau-Kreis | keine-angabe | 2.578 |
+| `code:BW` | © Daten aus dem Geoportal Raumordnung Baden-Württemberg | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 28.649 |
+| `stadt:STUTTGART` | Stadt Stuttgart, Amt für Stadtplanung und Wohnen (CC BY 4.0) | [cc-by-4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | 3.317 |
+| `land:BW_ALB_DONAU` | Landratsamt Alb-Donau-Kreis | keine-angabe | 2.579 |
 | `stadt:WAIBLINGEN` | Stadt Waiblingen | keine-angabe | 868 |
 | `kommone:107` | Stadt Aalen (über Komm.ONE) | keine-angabe | 753 |
-| `stadt:KARLSRUHE` | Stadt Karlsruhe, Liegenschaftsamt | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 677 |
+| `stadt:KARLSRUHE` | Stadt Karlsruhe, Liegenschaftsamt (geoportal.karlsruhe.de/bplan), Datenlizenz Deutschland – Namensnennung – Version 2.0 | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 677 |
 | `stadt:FREIBURG` | Datengrundlage: Stadt Freiburg, www.freiburg.de (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 667 |
 | `kommone:789` | Stadt Heilbronn (über Komm.ONE) | keine-angabe | 659 |
 | `adapter:mannheim` | © Stadt Mannheim | keine-angabe | 631 |
@@ -42,7 +42,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `stadt:PFORZHEIM` | Stadt Pforzheim | keine-bedingungen | 475 |
 | `kommone:34` | Stadt Vaihingen an der Enz (über Komm.ONE) | keine-angabe | 440 |
 | `kommone:202` | Stadt Backnang (über Komm.ONE) | keine-angabe | 431 |
-| `kommone:482` | Stadt Schwäbisch Hall (über Komm.ONE) | keine-angabe | 411 |
+| `kommone:482` | Stadt Schwäbisch Hall (über Komm.ONE) | keine-angabe | 412 |
 | `haleconnect:948` | Stadt Ellwangen (Jagst) (über hale»connect) | keine-angabe | 407 |
 | `kommone:149` | Stadt Filderstadt (über Komm.ONE) | keine-angabe | 375 |
 | `stadt:ESSLINGEN` | Stadt Esslingen a.N., Stadtplanungsamt, www.esslingen.de | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 363 |
@@ -75,8 +75,8 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:809.00bddfad` | Gemeinde Walddorfhäslach (über Komm.ONE) | keine-angabe | 199 |
 | `haleconnect:1114` | Stadt Remseck am Neckar (über hale»connect) | keine-angabe | 197 |
 | `haleconnect:1240` | Stadt Weil der Stadt (über hale»connect) | keine-angabe | 196 |
-| `kommone:438` | Stadt Ettlingen (über Komm.ONE) | keine-angabe | 194 |
 | `kommone:128` | Stadt Murrhardt (über Komm.ONE) | keine-angabe | 193 |
+| `kommone:438` | Stadt Ettlingen (über Komm.ONE) | keine-angabe | 193 |
 | `kommone:35` | Stadt Ditzingen (über Komm.ONE) | keine-angabe | 192 |
 | `kommone:526` | Stadt Eppingen (über Komm.ONE) | keine-angabe | 190 |
 | `kommone:270` | Stadt Aichtal (über Komm.ONE) | keine-angabe | 189 |
@@ -95,7 +95,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:259` | Gemeinde Neuhausen auf den Fildern (über Komm.ONE) | keine-angabe | 174 |
 | `kommone:122` | Stadt Künzelsau (über Komm.ONE) | keine-angabe | 172 |
 | `kommone:252` | Stadt Herbrechtingen (über Komm.ONE) | keine-angabe | 172 |
-| `kommone:194` | Stadt Sachsenheim (über Komm.ONE) | keine-angabe | 170 |
+| `kommone:194` | Stadt Sachsenheim (über Komm.ONE) | keine-angabe | 171 |
 | `kommone:462` | Stadt Kraichtal (über Komm.ONE) | keine-angabe | 168 |
 | `kommone:24` | Stadt Besigheim (über Komm.ONE) | keine-angabe | 167 |
 | `kommone:297` | Stadt Ostfildern (über Komm.ONE) | keine-angabe | 166 |
@@ -169,17 +169,17 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:156` | Gemeinde Essingen (über Komm.ONE) | keine-angabe | 114 |
 | `kommone:374` | Gemeinde Weingarten (Baden) (über Komm.ONE) | keine-angabe | 114 |
 | `kommone:581` | Stadt Wiesloch (über Komm.ONE) | keine-angabe | 114 |
+| `kommone:126` | Gemeinde Untergruppenbach (über Komm.ONE) | keine-angabe | 113 |
 | `kommone:137` | Gemeinde Löchgau (über Komm.ONE) | keine-angabe | 113 |
 | `kommone:117` | Gemeinde Illerkirchberg (über Komm.ONE) | keine-angabe | 112 |
-| `kommone:126` | Gemeinde Untergruppenbach (über Komm.ONE) | keine-angabe | 112 |
 | `kommone:474` | Stadt Gundelsheim (über Komm.ONE) | keine-angabe | 112 |
 | `land:BW_ZOLLERNALB` | © Landratsamt Zollernalbkreis, www.zollernalbkreis.de | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 112 |
 | `haleconnect:1226` | Gemeindeverwaltungsverband Bad Buchau (über hale»connect) | keine-angabe | 111 |
+| `kommone:133` | Gemeinde Sersheim (über Komm.ONE) | keine-angabe | 111 |
 | `kommone:23` | Stadt Bönnigheim (über Komm.ONE) | keine-angabe | 111 |
 | `kommone:432` | Stadt Mosbach (über Komm.ONE) | keine-angabe | 111 |
 | `kommone:8` | Gemeinde Murr (über Komm.ONE) | keine-angabe | 111 |
 | `haleconnect:1349` | Gemeinde St. Johann (über hale»connect) | keine-angabe | 110 |
-| `kommone:133` | Gemeinde Sersheim (über Komm.ONE) | keine-angabe | 110 |
 | `kommone:26` | Gemeinde Erdmannhausen (über Komm.ONE) | keine-angabe | 110 |
 | `kommone:386` | Stadt Rheinfelden (Baden) (über Komm.ONE) | keine-angabe | 110 |
 | `haleconnect:1209` | Stadt Neresheim (über hale»connect) | keine-angabe | 109 |
@@ -190,10 +190,10 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:89` | Gemeinde Rosengarten (über Komm.ONE) | keine-angabe | 109 |
 | `kommone:262` | Stadt St. Georgen im Schwarzwald (über Komm.ONE) | keine-angabe | 108 |
 | `haleconnect:1109` | Gemeinde Aichwald (über hale»connect) | keine-angabe | 107 |
+| `kommone:291` | Stadt Meßkirch (über Komm.ONE) | keine-angabe | 107 |
 | `kommone:322` | Gemeinde Nordheim (über Komm.ONE) | keine-angabe | 107 |
 | `kommone:533` | Stadt Eberbach (über Komm.ONE) | keine-angabe | 107 |
 | `haleconnect:1265` | Stadt Rottweil (über hale»connect) | keine-angabe | 106 |
-| `kommone:291` | Stadt Meßkirch (über Komm.ONE) | keine-angabe | 106 |
 | `kommone:591` | Gemeinde Baltmannsweiler (über Komm.ONE) | keine-angabe | 106 |
 | `kommone:735` | Stadt Dornstetten (über Komm.ONE) | keine-angabe | 106 |
 | `haleconnect:1053` | Gemeinde Aidlingen (über hale»connect) | keine-angabe | 105 |
@@ -201,13 +201,13 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:116` | Gemeinde Hüttlingen (über Komm.ONE) | keine-angabe | 105 |
 | `kommone:401` | Gemeinde Dettenheim (über Komm.ONE) | keine-angabe | 105 |
 | `kommone:522` | Gemeinde Walzbachtal (über Komm.ONE) | keine-angabe | 104 |
-| `kommone:527` | Gemeinde Edingen-Neckarhausen (über Komm.ONE) | keine-angabe | 104 |
 | `stadt:ESSLINGEN_ALTBESTAND` | Stadt Esslingen a.N., Stadtplanungsamt, www.esslingen.de | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 104 |
 | `kommone:218` | Gemeinde Waldstetten (über Komm.ONE) | keine-angabe | 103 |
 | `kommone:653` | Stadt Schelklingen (über Komm.ONE) | keine-angabe | 103 |
 | `kommone:15` | Stadt Ingelfingen (über Komm.ONE) | keine-angabe | 101 |
 | `kommone:162` | Gemeinde Reichenbach an der Fils (über Komm.ONE) | keine-angabe | 101 |
 | `kommone:385` | Gemeinde Untermünkheim (über Komm.ONE) | keine-angabe | 101 |
+| `kommone:527` | Gemeinde Edingen-Neckarhausen (über Komm.ONE) | keine-angabe | 101 |
 | `kommone:245` | Stadt Donaueschingen (über Komm.ONE) | keine-angabe | 100 |
 | `kommone:28` | Gemeinde Möglingen (über Komm.ONE) | keine-angabe | 100 |
 | `kommone:515` | Gemeinde Schwendi (über Komm.ONE) | keine-angabe | 100 |
@@ -226,16 +226,17 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `haleconnect:1092` | Gemeinde Abstatt (über hale»connect) | keine-angabe | 93 |
 | `haleconnect:1221` | Pfullendorf (über hale»connect) | keine-angabe | 93 |
 | `kommone:810` | Gemeinde Bodelshausen (über Komm.ONE) | keine-angabe | 93 |
+| `kommone:265` | Stadt Rosenfeld (über Komm.ONE) | keine-angabe | 92 |
 | `kommone:29` | Gemeinde Tamm (über Komm.ONE) | keine-angabe | 92 |
 | `kommone:330` | Gemeinde Sankt Leon-Rot (über Komm.ONE) | keine-angabe | 92 |
 | `kommone:451` | Gemeinde Graben-Neudorf (über Komm.ONE) | keine-angabe | 92 |
 | `kommone:552` | Gemeinde Friolzheim (über Komm.ONE) | keine-angabe | 92 |
 | `kommone:83` | Gemeinde Zaberfeld (über Komm.ONE) | keine-angabe | 92 |
 | `kommone:94` | Gemeinde Westhausen (über Komm.ONE) | keine-angabe | 91 |
-| `kommone:265` | Stadt Rosenfeld (über Komm.ONE) | keine-angabe | 90 |
 | `kommone:592` | Gemeinde Steinen (über Komm.ONE) | keine-angabe | 90 |
 | `kommone:726` | Stadt Schriesheim (über Komm.ONE) | keine-angabe | 90 |
 | `kommone:763` | Stadt Wernau (Neckar) (über Komm.ONE) | keine-angabe | 90 |
+| `kommone:785.70fa9e8b` | Stadt Alpirsbach (über Komm.ONE) | keine-angabe | 90 |
 | `land:BW_ALB_DONAU_SATZUNGEN` | Landratsamt Alb-Donau-Kreis | keine-angabe | 90 |
 | `haleconnect:1106` | Gemeinde Köngen (über hale»connect) | keine-angabe | 88 |
 | `haleconnect:706` | Gemeinde Ehningen (über hale»connect) | keine-angabe | 88 |
@@ -245,11 +246,11 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:628` | Stadt Ladenburg (über Komm.ONE) | keine-angabe | 87 |
 | `haleconnect:1140` | Gemeindeverwaltung Pfalzgrafenweiler (über hale»connect) | keine-angabe | 86 |
 | `kommone:177` | Stadt Lauchheim (über Komm.ONE) | keine-angabe | 86 |
+| `kommone:355` | Stadt Lörrach (über Komm.ONE) | keine-angabe | 86 |
 | `kommone:607` | Stadt Osterburken (über Komm.ONE) | keine-angabe | 86 |
 | `kommone:131` | Gemeinde Deizisau (über Komm.ONE) | keine-angabe | 85 |
 | `kommone:292` | Stadt Gaggenau (über Komm.ONE) | keine-angabe | 85 |
 | `kommone:334.4d5cd928` | Stadt Hockenheim (über Komm.ONE) | keine-angabe | 85 |
-| `kommone:355` | Stadt Lörrach (über Komm.ONE) | keine-angabe | 85 |
 | `kommone:42` | Stadt Neudenau (über Komm.ONE) | keine-angabe | 85 |
 | `kommone:561` | Gemeinde Schwaikheim (über Komm.ONE) | keine-angabe | 85 |
 | `haleconnect:854` | Stadt Bad Urach (über hale»connect) | keine-angabe | 84 |
@@ -263,11 +264,11 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `haleconnect:1143` | Stadtverwaltung Sulz (über hale»connect) | keine-angabe | 81 |
 | `haleconnect:1146` | Isny (über hale»connect) | keine-angabe | 81 |
 | `kommone:111` | Gemeinde Kirchheim am Neckar (über Komm.ONE) | keine-angabe | 81 |
+| `kommone:480` | Stadt Eppelheim (über Komm.ONE) | keine-angabe | 81 |
 | `kommone:517` | Gemeinde Marxzell (über Komm.ONE) | keine-angabe | 81 |
 | `kommone:675` | Gemeinde Heddesheim (über Komm.ONE) | keine-angabe | 81 |
 | `kommone:190` | Gemeinde Altbach (über Komm.ONE) | keine-angabe | 80 |
 | `kommone:284` | Gemeinde Wolfschlugen (über Komm.ONE) | keine-angabe | 80 |
-| `kommone:480` | Stadt Eppelheim (über Komm.ONE) | keine-angabe | 80 |
 | `kommone:665` | Gemeinde Sandhausen (über Komm.ONE) | keine-angabe | 80 |
 | `kommone:766` | Gemeinde Albershausen (über Komm.ONE) | keine-angabe | 80 |
 | `kommone:80` | Gemeinde Wäschenbeuren (über Komm.ONE) | keine-angabe | 80 |
@@ -295,6 +296,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:408` | Gemeinde Salem (über Komm.ONE) | keine-angabe | 76 |
 | `kommone:266` | Gemeinde Mulfingen (über Komm.ONE) | keine-angabe | 75 |
 | `kommone:555` | Gemeinde Rechberghausen (über Komm.ONE) | keine-angabe | 75 |
+| `kommone:798` | Gemeinde Salach (über Komm.ONE) | keine-angabe | 75 |
 | `haleconnect:1056` | Gemeinde Böbingen an der Rems (über hale»connect) | keine-angabe | 74 |
 | `kommone:32` | Gemeinde Walheim (über Komm.ONE) | keine-angabe | 74 |
 | `kommone:589` | Gemeinde Schefflenz (über Komm.ONE) | keine-angabe | 73 |
@@ -304,14 +306,15 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:104` | Gemeinde Großbettlingen (über Komm.ONE) | keine-angabe | 72 |
 | `kommone:150` | Gemeinde Obrigheim (über Komm.ONE) | keine-angabe | 72 |
 | `kommone:326` | Stadt Bad Dürrheim (über Komm.ONE) | keine-angabe | 72 |
+| `kommone:655` | Stadt Furtwangen im Schwarzwald (über Komm.ONE) | keine-angabe | 72 |
+| `kommone:788` | Stadt Horb am Neckar (über Komm.ONE) | keine-angabe | 72 |
 | `kommone:792` | Gemeinde Königsfeld im Schwarzwald (über Komm.ONE) | keine-angabe | 72 |
 | `haleconnect:1276` | Gemeinde Deggingen (über hale»connect) | keine-angabe | 71 |
 | `kommone:22` | Gemeinde Mundelsheim (über Komm.ONE) | keine-angabe | 71 |
 | `kommone:447` | Gemeinde Mühlhausen im Kraichgau (über Komm.ONE) | keine-angabe | 71 |
-| `kommone:655` | Stadt Furtwangen im Schwarzwald (über Komm.ONE) | keine-angabe | 71 |
+| `kommone:548` | Gemeinde Hardthausen am Kocher (über Komm.ONE) | keine-angabe | 71 |
 | `kommone:407` | Gemeinde Ketsch (über Komm.ONE) | keine-angabe | 70 |
 | `kommone:486` | Gemeinde Muggensturm (über Komm.ONE) | keine-angabe | 70 |
-| `kommone:548` | Gemeinde Hardthausen am Kocher (über Komm.ONE) | keine-angabe | 70 |
 | `stadt:GOEPPINGEN` | Geodaten (c) Stadt Göppingen, geoportal.goeppingen.de | keine-angabe | 70 |
 | `haleconnect:1245` | Gemeinde Bad Ditzenbach (über hale»connect) | keine-angabe | 69 |
 | `haleconnect:1287` | Gemeinde Eutingen (über hale»connect) | keine-angabe | 69 |
@@ -348,7 +351,6 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:711` | Stadt Bad Teinach-Zavelstein (über Komm.ONE) | keine-angabe | 62 |
 | `haleconnect:1490` | Stadt Hayingen (über hale»connect) | keine-angabe | 61 |
 | `kommone:362` | Gemeinde Gemmingen (über Komm.ONE) | keine-angabe | 61 |
-| `kommone:798` | Gemeinde Salach (über Komm.ONE) | keine-angabe | 61 |
 | `haleconnect:1213` | Gemeinde Bad Überkingen (über hale»connect) | keine-angabe | 60 |
 | `haleconnect:1225` | Bodnegg (über hale»connect) | keine-angabe | 60 |
 | `kommone:142` | Gemeinde Lichtenwald (über Komm.ONE) | keine-angabe | 60 |
@@ -374,12 +376,12 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:304` | Gemeinde Kohlberg (über Komm.ONE) | keine-angabe | 56 |
 | `kommone:469` | Gemeinde Billigheim (über Komm.ONE) | keine-angabe | 56 |
 | `kommone:625` | Gemeinde Seelbach (über Komm.ONE) | keine-angabe | 56 |
+| `kommone:139` | Gemeinde Elztal (über Komm.ONE) | keine-angabe | 55 |
 | `kommone:182` | Gemeinde Mutlangen (über Komm.ONE) | keine-angabe | 55 |
 | `kommone:440` | Stadt Burladingen (über Komm.ONE) | keine-angabe | 55 |
 | `haleconnect:1244` | Gemeinde Jettingen (über hale»connect) | keine-angabe | 54 |
 | `haleconnect:1253` | Gemeinde Bisingen (über hale»connect) | keine-angabe | 54 |
 | `kommone:129` | Gemeinde Iggingen (über Komm.ONE) | keine-angabe | 54 |
-| `kommone:139` | Gemeinde Elztal (über Komm.ONE) | keine-angabe | 54 |
 | `kommone:16` | Stadt Neuenstein (über Komm.ONE) | keine-angabe | 54 |
 | `kommone:17` | Stadt Niedernhall (über Komm.ONE) | keine-angabe | 54 |
 | `kommone:508` | Gemeinde Braunsbach (über Komm.ONE) | keine-angabe | 54 |
@@ -444,6 +446,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `haleconnect:1001` | Waldburg (über hale»connect) | keine-angabe | 43 |
 | `haleconnect:1196` | Gemeinde Kirchardt (über hale»connect) | keine-angabe | 43 |
 | `haleconnect:1222` | Kißlegg (über hale»connect) | keine-angabe | 43 |
+| `haleconnect:1477` | Gemeinde Vöhringen (BW) (über hale»connect) | keine-angabe | 43 |
 | `kommone:160` | Gemeinde Merklingen (über Komm.ONE) | keine-angabe | 43 |
 | `kommone:271` | Gemeinde Neidlingen (über Komm.ONE) | keine-angabe | 43 |
 | `kommone:437` | Gemeinde Epfendorf (über Komm.ONE) | keine-angabe | 43 |
@@ -451,7 +454,6 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:532` | Gemeinde Eberstadt (über Komm.ONE) | keine-angabe | 43 |
 | `kommone:663` | Gemeinde Hattenhofen (über Komm.ONE) | keine-angabe | 43 |
 | `haleconnect:1377` | Amtzell (über hale»connect) | keine-angabe | 42 |
-| `haleconnect:1477` | Gemeinde Vöhringen (BW) (über hale»connect) | keine-angabe | 42 |
 | `kommone:295` | Gemeinde Massenbachhausen (über Komm.ONE) | keine-angabe | 42 |
 | `kommone:350` | Gemeinde Hardheim (über Komm.ONE) | keine-angabe | 42 |
 | `kommone:46` | Gemeinde Lobbach (über Komm.ONE) | keine-angabe | 42 |
@@ -461,6 +463,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `haleconnect:1065.d4137cf8` | Gemeinde Göggingen (über hale»connect) | keine-angabe | 41 |
 | `kommone:251` | Gemeinde Brigachtal (über Komm.ONE) | keine-angabe | 41 |
 | `kommone:375` | Gemeinde Bad Bellingen (über Komm.ONE) | keine-angabe | 41 |
+| `kommone:431` | Stadt Neuenburg am Rhein (über Komm.ONE) | keine-angabe | 41 |
 | `kommone:505` | Gemeinde Heiligkreuzsteinach (über Komm.ONE) | keine-angabe | 41 |
 | `kommone:525` | Gemeinde Gondelsheim (über Komm.ONE) | keine-angabe | 41 |
 | `kommone:723` | Stadt Spaichingen (über Komm.ONE) | keine-angabe | 41 |
@@ -475,15 +478,14 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:760` | Gemeinde Ebhausen (über Komm.ONE) | keine-angabe | 40 |
 | `kommone:762` | Stadt Kandern (über Komm.ONE) | keine-angabe | 40 |
 | `haleconnect:1353` | Stadt Ehingen (Donau) (über hale»connect) | keine-angabe | 39 |
+| `kommone:449` | Gemeinde Dotternhausen (über Komm.ONE) | keine-angabe | 39 |
 | `kommone:557` | Gemeinde Altdorf (über Komm.ONE) | keine-angabe | 39 |
 | `kommone:570` | Stadt Wiesensteig (über Komm.ONE) | keine-angabe | 39 |
 | `kommone:745` | Gemeinde Neustetten (über Komm.ONE) | keine-angabe | 39 |
 | `haleconnect:1228` | Gemeinde Deckenpfronn (über hale»connect) | keine-angabe | 38 |
 | `kommone:331` | Gemeinde Niefern-Öschelbronn (über Komm.ONE) | keine-angabe | 38 |
-| `kommone:449` | Gemeinde Dotternhausen (über Komm.ONE) | keine-angabe | 38 |
 | `kommone:611` | Gemeinde Simmersfeld (über Komm.ONE) | keine-angabe | 38 |
 | `kommone:301` | Gemeinde Schonach im Schwarzwald (über Komm.ONE) | keine-angabe | 37 |
-| `kommone:431` | Stadt Neuenburg am Rhein (über Komm.ONE) | keine-angabe | 37 |
 | `kommone:44` | Gemeinde Seckach (über Komm.ONE) | keine-angabe | 37 |
 | `kommone:97` | Gemeinde Berghülen (über Komm.ONE) | keine-angabe | 37 |
 | `haleconnect:1135` | Achberg (über hale»connect) | keine-angabe | 36 |
@@ -500,11 +502,11 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:388` | Gemeinde Pfaffenhofen (über Komm.ONE) | keine-angabe | 34 |
 | `kommone:391` | Stadt Hüfingen (über Komm.ONE) | keine-angabe | 34 |
 | `kommone:688` | Gemeinde Binzen (über Komm.ONE) | keine-angabe | 34 |
+| `haleconnect:944` | Gemeinde Sontheim an der Brenz (über hale»connect) | keine-angabe | 33 |
 | `kommone:168` | Gemeinde Hermaringen (über Komm.ONE) | keine-angabe | 33 |
 | `kommone:170` | Gemeinde Owingen (über Komm.ONE) | keine-angabe | 33 |
 | `kommone:311` | Gemeinde Dietingen (über Komm.ONE) | keine-angabe | 33 |
 | `kommone:396` | Gemeinde Hochdorf (über Komm.ONE) | keine-angabe | 33 |
-| `haleconnect:944` | Gemeinde Sontheim an der Brenz (über hale»connect) | keine-angabe | 32 |
 | `kommone:140` | Gemeinde Ohmden (über Komm.ONE) | keine-angabe | 32 |
 | `kommone:188` | Gemeinde Ingoldingen (über Komm.ONE) | keine-angabe | 32 |
 | `kommone:20` | Gemeinde Weißbach (über Komm.ONE) | keine-angabe | 32 |
@@ -523,6 +525,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:256` | Gemeinde Lonsee (über Komm.ONE) | keine-angabe | 30 |
 | `kommone:319` | Gemeinde Mönsheim (über Komm.ONE) | keine-angabe | 30 |
 | `kommone:33` | Gemeinde Hessigheim (über Komm.ONE) | keine-angabe | 30 |
+| `kommone:445` | Gemeinde Stetten am kalten Markt (über Komm.ONE) | keine-angabe | 30 |
 | `kommone:567` | Gemeinde Gruibingen (über Komm.ONE) | keine-angabe | 30 |
 | `haleconnect:1072` | Gutenzell-Hürbel (über hale»connect) | keine-angabe | 29 |
 | `haleconnect:1183` | Gemeinde Schlat (über hale»connect) | keine-angabe | 29 |
@@ -542,11 +545,11 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:339` | Stadt Schönau im Schwarzwald (über Komm.ONE) | keine-angabe | 28 |
 | `kommone:430` | Gemeinde Oberried (über Komm.ONE) | keine-angabe | 28 |
 | `kommone:603` | Gemeinde Wimsheim (über Komm.ONE) | keine-angabe | 28 |
-| `kommone:692` | Stadt Langenau (über Komm.ONE) | keine-angabe | 28 |
 | `haleconnect:932` | Gemeinde Wört (über hale»connect) | keine-angabe | 27 |
 | `kommone:371` | Gemeinde Kleines Wiesental (über Komm.ONE) | keine-angabe | 27 |
 | `kommone:569` | Gemeinde Mühlhausen im Täle (über Komm.ONE) | keine-angabe | 27 |
 | `kommone:667` | Gemeinde Gutach im Breisgau (über Komm.ONE) | keine-angabe | 27 |
+| `kommone:692` | Stadt Langenau (über Komm.ONE) | keine-angabe | 27 |
 | `kommone:124` | Gemeinde Erkenbrechtsweiler (über Komm.ONE) | keine-angabe | 26 |
 | `kommone:277` | Gemeinde Erolzheim (über Komm.ONE) | keine-angabe | 26 |
 | `kommone:287` | Gemeinde Leinzell (über Komm.ONE) | keine-angabe | 26 |
@@ -568,15 +571,14 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `haleconnect:930` | Gemeinde Täferrot (über hale»connect) | keine-angabe | 24 |
 | `kommone:144` | Gemeinde Aldingen (über Komm.ONE) | keine-angabe | 24 |
 | `kommone:157` | Gemeinde Heiligenberg (über Komm.ONE) | keine-angabe | 24 |
-| `kommone:445` | Gemeinde Stetten am kalten Markt (über Komm.ONE) | keine-angabe | 24 |
 | `kommone:654` | Stadt Trossingen (über Komm.ONE) | keine-angabe | 24 |
 | `kommone:686` | Gemeinde Roigheim (über Komm.ONE) | keine-angabe | 24 |
+| `kommone:95` | Gemeinde Daisendorf (über Komm.ONE) | keine-angabe | 24 |
 | `haleconnect:1318` | Gemeinde Kirchentellinsfurt (über hale»connect) | keine-angabe | 23 |
 | `kommone:280` | Gemeinde Neufra (über Komm.ONE) | keine-angabe | 23 |
 | `kommone:286` | Gemeinde Mönchweiler (über Komm.ONE) | keine-angabe | 23 |
 | `kommone:582` | Gemeinde Wiesenbach (über Komm.ONE) | keine-angabe | 23 |
 | `kommone:590` | Gemeinde Immendingen an der Donau (über Komm.ONE) | keine-angabe | 23 |
-| `kommone:785.70fa9e8b` | Stadt Alpirsbach (über Komm.ONE) | keine-angabe | 23 |
 | `haleconnect:778` | Gemeinde Jungingen (über hale»connect) | keine-angabe | 22 |
 | `kommone:108` | Stadt Laichingen (über Komm.ONE) | keine-angabe | 22 |
 | `kommone:250` | Stadt Triberg (über Komm.ONE) | keine-angabe | 22 |
@@ -596,11 +598,11 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:223` | Gemeinde Ebersbach-Musbach (über Komm.ONE) | keine-angabe | 20 |
 | `kommone:324` | Gemeinde Sternenfels (über Komm.ONE) | keine-angabe | 20 |
 | `kommone:384` | Gemeinde Straßberg (über Komm.ONE) | keine-angabe | 20 |
+| `kommone:422` | Gemeinde Stegen (über Komm.ONE) | keine-angabe | 20 |
 | `kommone:484` | Gemeinde Erlenmoos (über Komm.ONE) | keine-angabe | 20 |
 | `kommone:495` | Gemeinde Umkirch (über Komm.ONE) | keine-angabe | 20 |
 | `kommone:514` | Gemeinde Ostelsheim (über Komm.ONE) | keine-angabe | 20 |
 | `kommone:600` | Gemeinde Kieselbronn (über Komm.ONE) | keine-angabe | 20 |
-| `kommone:788` | Stadt Horb am Neckar (über Komm.ONE) | keine-angabe | 20 |
 | `kommone:814` | Gemeinde Fluorn-Winzeln (über Komm.ONE) | keine-angabe | 20 |
 | `kommone:344` | Gemeinde Wieden (über Komm.ONE) | keine-angabe | 19 |
 | `kommone:43` | Gemeinde Eschelbronn (über Komm.ONE) | keine-angabe | 19 |
@@ -610,24 +612,23 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:121` | Gemeinde Zweiflingen (über Komm.ONE) | keine-angabe | 18 |
 | `kommone:167` | Gemeinde Herdwangen-Schönach (über Komm.ONE) | keine-angabe | 18 |
 | `kommone:229` | Gemeinde Schönwald im Schwarzwald (über Komm.ONE) | keine-angabe | 18 |
-| `kommone:422` | Gemeinde Stegen (über Komm.ONE) | keine-angabe | 18 |
+| `kommone:416` | Gemeinde Ratshausen (über Komm.ONE) | keine-angabe | 18 |
 | `kommone:499` | Gemeinde Wurmlingen (über Komm.ONE) | keine-angabe | 18 |
 | `kommone:530` | Gemeinde Wutach (über Komm.ONE) | keine-angabe | 18 |
 | `kommone:615` | Gemeinde Sinzheim (über Komm.ONE) | keine-angabe | 18 |
 | `kommone:381` | Gemeinde Schenkenzell (über Komm.ONE) | keine-angabe | 17 |
-| `kommone:416` | Gemeinde Ratshausen (über Komm.ONE) | keine-angabe | 17 |
 | `kommone:467` | Stadt Bad Rappenau (über Komm.ONE) | keine-angabe | 17 |
 | `kommone:494` | Gemeinde Neuhausen ob Eck (über Komm.ONE) | keine-angabe | 17 |
 | `kommone:496` | Gemeinde Siegelsbach (über Komm.ONE) | keine-angabe | 17 |
 | `kommone:543.e38e8d10` | Stadt Kirchheim unter Teck (über Komm.ONE) | keine-angabe | 17 |
 | `kommone:709` | Gemeinde Eimeldingen (über Komm.ONE) | keine-angabe | 17 |
 | `kommone:428` | Gemeinde Epfenbach (über Komm.ONE) | keine-angabe | 16 |
+| `kommone:436` | Gemeinde Schallstadt (über Komm.ONE) | keine-angabe | 16 |
 | `kommone:492` | Gemeinde Zaisenhausen (über Komm.ONE) | keine-angabe | 16 |
 | `kommone:720` | Gemeinde Frittlingen (über Komm.ONE) | keine-angabe | 16 |
 | `kommone:172` | Gemeinde Kressbronn (über Komm.ONE) | keine-angabe | 15 |
 | `kommone:186` | Gemeinde Attenweiler (über Komm.ONE) | keine-angabe | 15 |
 | `kommone:406` | Stadt Rheinstetten (über Komm.ONE) | keine-angabe | 15 |
-| `kommone:436` | Gemeinde Schallstadt (über Komm.ONE) | keine-angabe | 15 |
 | `kommone:535` | Gemeinde Winden im Elztal (über Komm.ONE) | keine-angabe | 15 |
 | `kommone:685` | Gemeinde Rümmingen (über Komm.ONE) | keine-angabe | 15 |
 | `kommone:163` | Stadt Hettingen (über Komm.ONE) | keine-angabe | 14 |
@@ -635,13 +636,13 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:309` | Gemeinde Sauldorf (über Komm.ONE) | keine-angabe | 14 |
 | `kommone:343` | Gemeinde Wembach (über Komm.ONE) | keine-angabe | 14 |
 | `kommone:539` | Gemeinde Gütenbach (über Komm.ONE) | keine-angabe | 14 |
+| `kommone:541` | Gemeinde Hausen am Tann (über Komm.ONE) | keine-angabe | 14 |
 | `kommone:657` | Stadt Geisingen (über Komm.ONE) | keine-angabe | 14 |
 | `kommone:718` | Gemeinde Denkingen (über Komm.ONE) | keine-angabe | 14 |
 | `haleconnect:1013` | Gemeinde Riesbürg (über hale»connect) | keine-angabe | 13 |
 | `kommone:403` | Stadt Bad Krozingen (über Komm.ONE) | keine-angabe | 13 |
 | `kommone:519` | Gemeinde Binau (über Komm.ONE) | keine-angabe | 13 |
 | `kommone:520` | Gemeinde Zuzenhausen (über Komm.ONE) | keine-angabe | 13 |
-| `kommone:541` | Gemeinde Hausen am Tann (über Komm.ONE) | keine-angabe | 13 |
 | `kommone:562` | Gemeinde Ötigheim (über Komm.ONE) | keine-angabe | 13 |
 | `kommone:630` | Gemeinde Biberach/Baden (über Komm.ONE) | keine-angabe | 13 |
 | `kommone:714` | Gemeinde Sasbach am Kaiserstuhl (über Komm.ONE) | keine-angabe | 13 |
@@ -651,24 +652,27 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:568` | Gemeinde Hohenstadt (über Komm.ONE) | keine-angabe | 12 |
 | `kommone:621` | Gemeinde Riegel am Kaiserstuhl (über Komm.ONE) | keine-angabe | 12 |
 | `kommone:222` | Gemeinde Ebenweiler (über Komm.ONE) | keine-angabe | 11 |
+| `kommone:249` | Gemeinde Dormettingen (über Komm.ONE) | keine-angabe | 11 |
 | `kommone:320` | Gemeinde Birkenfeld (über Komm.ONE) | keine-angabe | 11 |
 | `kommone:602` | Gemeinde Dautmergen (über Komm.ONE) | keine-angabe | 11 |
 | `kommone:633` | Stadt Emmendingen (über Komm.ONE) | keine-angabe | 11 |
 | `kommone:648.062a7f3d` | Stadt Geislingen an der Steige (über Komm.ONE) | keine-angabe | 11 |
 | `kommone:672` | Gemeinde Reute (über Komm.ONE) | keine-angabe | 11 |
 | `kommone:710` | Gemeinde Altlußheim (über Komm.ONE) | keine-angabe | 11 |
+| `kommone:721` | Gemeinde Hausen ob Verena (über Komm.ONE) | keine-angabe | 11 |
 | `kommone:722` | Gemeinde Mahlstetten (über Komm.ONE) | keine-angabe | 11 |
 | `kommone:149.153d9dab` | Stadt Filderstadt (über Komm.ONE) | keine-angabe | 10 |
 | `kommone:212` | Gemeinde Unterstadion (über Komm.ONE) | keine-angabe | 10 |
 | `kommone:244` | Gemeinde Wehingen (über Komm.ONE) | keine-angabe | 10 |
-| `kommone:249` | Gemeinde Dormettingen (über Komm.ONE) | keine-angabe | 10 |
 | `kommone:442` | Gemeinde Biederbach (über Komm.ONE) | keine-angabe | 10 |
+| `kommone:506` | Gemeinde Adelberg (über Komm.ONE) | keine-angabe | 10 |
 | `kommone:566` | Gemeinde Drackenstein (über Komm.ONE) | keine-angabe | 10 |
 | `kommone:673` | Gemeinde Vörstetten (über Komm.ONE) | keine-angabe | 10 |
 | `kommone:677` | Gemeinde Emmingen-Liptingen (über Komm.ONE) | keine-angabe | 10 |
 | `kommone:764` | Gemeinde Elchesheim-Illingen (über Komm.ONE) | keine-angabe | 10 |
 | `haleconnect:1012` | Gemeinde Obergröningen (über hale»connect) | keine-angabe | 9 |
 | `haleconnect:1354` | Gemeinde Griesingen (über hale»connect) | keine-angabe | 9 |
+| `kommone:108.519aa035` | Stadt Laichingen (über Komm.ONE) | keine-angabe | 9 |
 | `kommone:238` | Gemeinde Bubsheim (über Komm.ONE) | keine-angabe | 9 |
 | `kommone:241` | Gemeinde Gosheim (über Komm.ONE) | keine-angabe | 9 |
 | `kommone:242` | Gemeinde Königsheim (über Komm.ONE) | keine-angabe | 9 |
@@ -676,12 +680,9 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:293` | Gemeinde Schallbach (über Komm.ONE) | keine-angabe | 9 |
 | `kommone:299` | Stadt Scheer (über Komm.ONE) | keine-angabe | 9 |
 | `kommone:338` | Gemeinde Fröhnd (über Komm.ONE) | keine-angabe | 9 |
-| `kommone:506` | Gemeinde Adelberg (über Komm.ONE) | keine-angabe | 9 |
 | `kommone:633.004c7987` | Stadt Emmendingen (über Komm.ONE) | keine-angabe | 9 |
 | `kommone:640` | Gemeinde Heddesbach (über Komm.ONE) | keine-angabe | 9 |
-| `kommone:721` | Gemeinde Hausen ob Verena (über Komm.ONE) | keine-angabe | 9 |
 | `kommone:801` | Gemeinde Wittlingen (über Komm.ONE) | keine-angabe | 9 |
-| `kommone:108.519aa035` | Stadt Laichingen (über Komm.ONE) | keine-angabe | 8 |
 | `kommone:221` | Gemeinde Boms (über Komm.ONE) | keine-angabe | 8 |
 | `kommone:231` | Gemeinde Riedhausen (über Komm.ONE) | keine-angabe | 8 |
 | `kommone:240` | Gemeinde Egesheim (über Komm.ONE) | keine-angabe | 8 |
@@ -691,6 +692,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:387` | Gemeinde Schwörstadt (über Komm.ONE) | keine-angabe | 8 |
 | `kommone:399` | Gemeinde Häg-Ehrsberg (über Komm.ONE) | keine-angabe | 8 |
 | `kommone:521` | Gemeinde Bad Schönborn (über Komm.ONE) | keine-angabe | 8 |
+| `kommone:576.cfe4b281` | Gemeinde Linkenheim-Hochstetten (über Komm.ONE) | keine-angabe | 8 |
 | `kommone:596` | Gemeinde Fischingen (über Komm.ONE) | keine-angabe | 8 |
 | `kommone:656` | Gemeinde Rheinmünster (über Komm.ONE) | keine-angabe | 8 |
 | `kommone:670` | Stadt Dietenheim (über Komm.ONE) | keine-angabe | 8 |
@@ -703,17 +705,18 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:574` | Gemeinde Hasel (über Komm.ONE) | keine-angabe | 7 |
 | `kommone:716` | Gemeinde Balgheim (über Komm.ONE) | keine-angabe | 7 |
 | `kommone:717` | Gemeinde Böttigen (über Komm.ONE) | keine-angabe | 7 |
-| `kommone:95` | Gemeinde Daisendorf (über Komm.ONE) | keine-angabe | 7 |
 | `kommone:119` | Gemeinde Dettingen unter Teck (über Komm.ONE) | keine-angabe | 6 |
 | `kommone:258` | Gemeinde Beimerstetten (über Komm.ONE) | keine-angabe | 6 |
 | `kommone:270.5f113825` | Stadt Aichtal (über Komm.ONE) | keine-angabe | 6 |
 | `kommone:305` | Gemeinde Stetten am Bodensee (über Komm.ONE) | keine-angabe | 6 |
+| `kommone:378.728ddcc4` | Stadt Oberderdingen (über Komm.ONE) | keine-angabe | 6 |
 | `kommone:493` | Gemeinde Karlsdorf-Neuthard (über Komm.ONE) | keine-angabe | 6 |
 | `kommone:674.365604f3` | Stadt Rastatt (über Komm.ONE) | keine-angabe | 6 |
 | `kommone:110` | Gemeinde Steinmauern (über Komm.ONE) | keine-angabe | 5 |
 | `kommone:196.c78b61fd` | Stadt Bietigheim-Bissingen (über Komm.ONE) | keine-angabe | 5 |
 | `kommone:203` | Gemeinde Lauterach (über Komm.ONE) | keine-angabe | 5 |
 | `kommone:205.95ee10c1` | Gemeinde Obermarchtal (über Komm.ONE) | keine-angabe | 5 |
+| `kommone:206.46ef6207` | Gemeinde Oberstadion (über Komm.ONE) | keine-angabe | 5 |
 | `kommone:227.a8063854` | Gemeinde Hoßkirch (über Komm.ONE) | keine-angabe | 5 |
 | `kommone:334` | Stadt Hockenheim (über Komm.ONE) | keine-angabe | 5 |
 | `kommone:341` | Gemeinde Tunau (über Komm.ONE) | keine-angabe | 5 |
@@ -723,19 +726,17 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:613.3ca2db15` | Gemeinde Kronau (über Komm.ONE) | keine-angabe | 5 |
 | `kommone:692.22095e22` | Stadt Langenau (über Komm.ONE) | keine-angabe | 5 |
 | `haleconnect:952.8a45b92f` | Gemeinde Rainau (über hale»connect) | keine-angabe | 4 |
-| `kommone:206.46ef6207` | Gemeinde Oberstadion (über Komm.ONE) | keine-angabe | 4 |
+| `kommone:204.178eda3f` | Stadt Munderkingen (über Komm.ONE) | keine-angabe | 4 |
 | `kommone:221.e352d170` | Gemeinde Boms (über Komm.ONE) | keine-angabe | 4 |
 | `kommone:224` | Gemeinde Eichstegen (über Komm.ONE) | keine-angabe | 4 |
 | `kommone:224.3e1a6e63` | Gemeinde Eichstegen (über Komm.ONE) | keine-angabe | 4 |
 | `kommone:361` | Gemeinde Hagnau am Bodensee (über Komm.ONE) | keine-angabe | 4 |
-| `kommone:378.728ddcc4` | Stadt Oberderdingen (über Komm.ONE) | keine-angabe | 4 |
 | `kommone:451.317da3c1` | Gemeinde Graben-Neudorf (über Komm.ONE) | keine-angabe | 4 |
 | `kommone:485` | Gemeinde Bötzingen (über Komm.ONE) | keine-angabe | 4 |
 | `kommone:593.a789f815` | Gemeinde Plankstadt (über Komm.ONE) | keine-angabe | 4 |
 | `kommone:762.4dc44eba` | Stadt Kandern (über Komm.ONE) | keine-angabe | 4 |
 | `kommone:776` | Gemeinde Talheim (Tuttlingen) (über Komm.ONE) | keine-angabe | 4 |
 | `haleconnect:1038.b121bbce` | Gemeinde Durlangen (über hale»connect) | keine-angabe | 3 |
-| `kommone:204.178eda3f` | Stadt Munderkingen (über Komm.ONE) | keine-angabe | 3 |
 | `kommone:209` | Gemeinde Untermarchtal (über Komm.ONE) | keine-angabe | 3 |
 | `kommone:220.beed31c4` | Gemeinde Altshausen (über Komm.ONE) | keine-angabe | 3 |
 | `kommone:227` | Gemeinde Hoßkirch (über Komm.ONE) | keine-angabe | 3 |
@@ -756,6 +757,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:719` | Gemeinde Dürbheim (über Komm.ONE) | keine-angabe | 3 |
 | `kommone:775` | Gemeinde Gunningen (über Komm.ONE) | keine-angabe | 3 |
 | `kommone:797` | Gemeinde Börtlingen (über Komm.ONE) | keine-angabe | 3 |
+| `kommone:91` | Gemeinde Frickenhausen (über Komm.ONE) | keine-angabe | 3 |
 | `haleconnect:1355` | Gemeinde Öpfingen (über hale»connect) | keine-angabe | 2 |
 | `kommone:104.e6ac5c2d` | Gemeinde Großbettlingen (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:118.b989a70f` | Stadt Owen (über Komm.ONE) | keine-angabe | 2 |
@@ -768,10 +770,11 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:230` | Gemeinde Königseggwald (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:274.412675d6` | Gemeinde Holzmaden (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:377.305c41c0` | Gemeinde Grenzach-Wyhlen (über Komm.ONE) | keine-angabe | 2 |
+| `kommone:405` | Stadt Staufen im Breisgau (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:420` | Gemeinde Ebringen (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:481.408c4008` | Gemeinde Pfinztal (über Komm.ONE) | keine-angabe | 2 |
+| `kommone:540.25e7c0a9` | Gemeinde Waldachtal (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:554` | Gemeinde Oberboihingen (über Komm.ONE) | keine-angabe | 2 |
-| `kommone:576.cfe4b281` | Gemeinde Linkenheim-Hochstetten (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:592.53735617` | Gemeinde Steinen (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:608` | Gemeinde Bahlingen am Kaiserstuhl (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:68.5f21fcf9` | Gemeinde Langenargen (über Komm.ONE) | keine-angabe | 2 |
@@ -779,7 +782,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:696.a8365b3f` | Gemeinde Bernstadt (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:763.4b1f9a52` | Stadt Wernau (Neckar) (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:774` | Gemeinde Durchhausen (über Komm.ONE) | keine-angabe | 2 |
-| `kommone:91` | Gemeinde Frickenhausen (über Komm.ONE) | keine-angabe | 2 |
+| `kommone:798.7bc73151` | Gemeinde Salach (über Komm.ONE) | keine-angabe | 2 |
 | `kommone:98.30eceffa` | Gemeinde Bissingen an der Teck (über Komm.ONE) | keine-angabe | 2 |
 | `haleconnect:1042.97c15fbb` | Gemeinde Bartholomä (über hale»connect) | keine-angabe | 1 |
 | `haleconnect:1065.046fc69d` | Gemeinde Göggingen (über hale»connect) | keine-angabe | 1 |
@@ -804,11 +807,9 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:335.de0c1a32` | Gemeinde Efringen-Kirchen (über Komm.ONE) | keine-angabe | 1 |
 | `kommone:372.affe379a` | Gemeinde Maulburg (über Komm.ONE) | keine-angabe | 1 |
 | `kommone:381.77032d81` | Gemeinde Schenkenzell (über Komm.ONE) | keine-angabe | 1 |
-| `kommone:405` | Stadt Staufen im Breisgau (über Komm.ONE) | keine-angabe | 1 |
 | `kommone:413` | Gemeinde Hartheim am Rhein (über Komm.ONE) | keine-angabe | 1 |
 | `kommone:426` | Gemeinde Horben (über Komm.ONE) | keine-angabe | 1 |
 | `kommone:463.dc8ea681` | Stadt Neuffen (über Komm.ONE) | keine-angabe | 1 |
-| `kommone:540.25e7c0a9` | Gemeinde Waldachtal (über Komm.ONE) | keine-angabe | 1 |
 | `kommone:617` | Gemeinde Malsch (über Komm.ONE) | keine-angabe | 1 |
 | `kommone:631.30b6e32c` | Gemeinde Schliengen (über Komm.ONE) | keine-angabe | 1 |
 | `kommone:688.1f52cb87` | Gemeinde Binzen (über Komm.ONE) | keine-angabe | 1 |
@@ -820,52 +821,51 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `kommone:705.b8a187b0` | Gemeinde Weidenstetten (über Komm.ONE) | keine-angabe | 1 |
 | `kommone:735.7555e96a` | Stadt Dornstetten (über Komm.ONE) | keine-angabe | 1 |
 | `kommone:785` | Stadt Alpirsbach (über Komm.ONE) | keine-angabe | 1 |
-| `kommone:798.7bc73151` | Gemeinde Salach (über Komm.ONE) | keine-angabe | 1 |
 
 ## BY
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `land:BY_RIWA_SAMMELEBENE` | Landratsämter und Gemeinden in Bayern (über RIWA GIS) | keine-angabe | 20.165 |
-| `code:BY_DIPLANUNG` | DiPlanung Bayern | [cc-by-nd-4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.de) — **keine Bearbeitung** | 19.048 |
-| `land:BY_RIWA_TRAUNSTEIN_LK` | Landratsamt Traunstein (über RIWA GIS) | keine-angabe | 6.498 |
-| `land:BY_RIWA_ROSENHEIM_LK` | Landratsamt Rosenheim (über RIWA GIS) | keine-angabe | 4.908 |
+| `code:BY_DIPLANUNG` | DiPlanung Bayern | [cc-by-nd-4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.de) — **keine Bearbeitung** | 23.161 |
+| `land:BY_RIWA_SAMMELEBENE` | Landratsämter und Gemeinden in Bayern (über RIWA GIS) | keine-angabe | 20.166 |
+| `land:BY_RIWA_TRAUNSTEIN_LK` | Landratsamt Traunstein (über RIWA GIS) | keine-angabe | 6.501 |
+| `land:BY_RIWA_ROSENHEIM_LK` | Landratsamt Rosenheim (über RIWA GIS) | keine-angabe | 4.920 |
 | `land:BY_RIWA_MUENCHEN_LK` | Landratsamt München (über RIWA GIS) | keine-angabe | 3.430 |
 | `land:BY_RIWA_MIESBACH_LK` | Landratsamt Miesbach (über RIWA GIS) | keine-angabe | 2.809 |
-| `land:BY_RIWA_WEILHEIM_LK` | Landratsamt Weilheim-Schongau (über RIWA GIS) | keine-angabe | 2.733 |
-| `land:BY_STARNBERG` | (c) GeoLIS Landratsamt Starnberg (CC BY 4.0) | [cc-by-4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | 2.464 |
-| `land:BY_RIWA_ERDING_LK` | Landratsamt Erding (über RIWA GIS) | keine-angabe | 2.442 |
+| `land:BY_RIWA_WEILHEIM_LK` | Landratsamt Weilheim-Schongau (über RIWA GIS) | keine-angabe | 2.774 |
+| `land:BY_STARNBERG` | (c) GeoLIS Landratsamt Starnberg (CC BY 4.0) | [cc-by-4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | 2.461 |
+| `land:BY_RIWA_ERDING_LK` | Landratsamt Erding (über RIWA GIS) | keine-angabe | 2.445 |
 | `land:BY_RIWA_UNTERALLGAEU_LK` | Landratsamt Unterallgäu (über RIWA GIS) | keine-angabe | 2.196 |
-| `land:BY_RIWA_MUEHLDORF_LK` | Landratsamt Mühldorf a. Inn (über RIWA GIS) | keine-angabe | 2.156 |
-| `adapter:muenchen` | Landeshauptstadt München, Kommunalreferat – GeodatenService (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 1.985 |
-| `land:BY_RIWA_ALTOETTING_LK` | Landratsamt Altötting (über RIWA GIS) | keine-angabe | 1.923 |
-| `land:BY_RIWA_OSTALLGAEU_LK` | Landratsamt Ostallgäu (über RIWA GIS) | keine-angabe | 1.858 |
-| `land:BY_RIWA_ANSBACH_LK` | Landratsamt Ansbach (über RIWA GIS) | keine-angabe | 1.848 |
-| `land:BY_RIWA_EBERSBERG_LK` | Landratsamt Ebersberg (über RIWA GIS) | keine-angabe | 1.745 |
-| `reg:135` | Cham | keine-angabe | 1.688 |
-| `land:BY_RIWA_AICHACH_LK` | Landratsamt Aichach-Friedberg (über RIWA GIS) | keine-angabe | 1.680 |
+| `land:BY_RIWA_MUEHLDORF_LK` | Landratsamt Mühldorf a. Inn (über RIWA GIS) | keine-angabe | 2.158 |
+| `adapter:muenchen` | Landeshauptstadt München, Kommunalreferat – GeodatenService (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 1.987 |
+| `land:BY_RIWA_ALTOETTING_LK` | Landratsamt Altötting (über RIWA GIS) | keine-angabe | 1.922 |
+| `land:BY_RIWA_OSTALLGAEU_LK` | Landratsamt Ostallgäu (über RIWA GIS) | keine-angabe | 1.866 |
+| `land:BY_RIWA_ANSBACH_LK` | Landratsamt Ansbach (über RIWA GIS) | keine-angabe | 1.862 |
+| `land:BY_RIWA_EBERSBERG_LK` | Landratsamt Ebersberg (über RIWA GIS) | keine-angabe | 1.750 |
+| `reg:135` | Cham | keine-angabe | 1.692 |
+| `land:BY_RIWA_AICHACH_LK` | Landratsamt Aichach-Friedberg (über RIWA GIS) | keine-angabe | 1.682 |
 | `land:BY_SCHWANDORF` | Landratsamt Schwandorf | keine-angabe | 1.517 |
 | `land:BY_RIWA_OBERALLGAEU_LK` | Landratsamt Oberallgäu (über RIWA GIS) | keine-angabe | 1.473 |
-| `land:BY_RIWA_MAINSPESSART_LK` | Landratsamt Main-Spessart (über RIWA GIS) | keine-angabe | 1.413 |
-| `land:BY_RIWA_ROTTAL_LK` | Landratsamt Rottal-Inn (über RIWA GIS) | keine-angabe | 1.254 |
+| `land:BY_RIWA_MAINSPESSART_LK` | Landratsamt Main-Spessart (über RIWA GIS) | keine-angabe | 1.415 |
+| `land:BY_RIWA_ROTTAL_LK` | Landratsamt Rottal-Inn (über RIWA GIS) | keine-angabe | 1.260 |
 | `reg:2` | Regensburg | keine-angabe | 1.240 |
-| `land:BY_RIWA_GARMISCH_LK` | Landratsamt Garmisch-Partenkirchen (über RIWA GIS) | keine-angabe | 1.172 |
-| `land:BY_RIWA_TOELZ_LK` | Landratsamt Bad Tölz-Wolfratshausen (über RIWA GIS) | keine-angabe | 1.063 |
+| `land:BY_RIWA_GARMISCH_LK` | Landratsamt Garmisch-Partenkirchen (über RIWA GIS) | keine-angabe | 1.173 |
+| `land:BY_RIWA_TOELZ_LK` | Landratsamt Bad Tölz-Wolfratshausen (über RIWA GIS) | keine-angabe | 1.065 |
 | `land:BY_RIWA_WUNSIEDEL_LK` | Landratsamt Wunsiedel i. Fichtelgebirge (über RIWA GIS) | keine-angabe | 1.055 |
 | `land:BY_RIWA_FUERTH_LK` | Landratsamt Fürth (über RIWA GIS) | keine-angabe | 848 |
 | `land:BY_NEUSTADT_WN` | Landratsamt Neustadt a.d. Waldnaab | keine-angabe | 819 |
 | `land:BY_RIWA_KULMBACH_LK` | Landratsamt Kulmbach (über RIWA GIS) | keine-angabe | 795 |
-| `reg:6` | Amberg-Sulzbach | keine-angabe | 782 |
+| `reg:6` | Amberg-Sulzbach | keine-angabe | 783 |
 | `stadt:PASSAU` | Stadt Passau | keine-angabe | 667 |
 | `stadt:NUERNBERG` | © Stadt Nürnberg | keine-angabe | 607 |
-| `land:BY_RIWA_KRONACH_LK` | Landratsamt Kronach (über RIWA GIS) | keine-angabe | 580 |
+| `land:BY_RIWA_KRONACH_LK` | Landratsamt Kronach (über RIWA GIS) | keine-angabe | 581 |
 | `reg:120` | Hof | keine-angabe | 538 |
 | `land:BY_RIWA_LINDAU_LK` | Landratsamt Lindau (Bodensee) (über RIWA GIS) | keine-angabe | 517 |
 | `land:BY_RIWA_LICHTENFELS_LK` | Landratsamt Lichtenfels (über RIWA GIS) | keine-angabe | 500 |
-| `land:BY_RIWA_HOF_LK` | Landratsamt Hof (über RIWA GIS) | keine-angabe | 482 |
-| `land:BY_RIWA_ANSBACH_GD` | Stadt Ansbach (über RIWA GIS) | keine-angabe | 438 |
+| `land:BY_RIWA_HOF_LK` | Landratsamt Hof (über RIWA GIS) | keine-angabe | 481 |
+| `land:BY_RIWA_ANSBACH_GD` | Stadt Ansbach (über RIWA GIS) | keine-angabe | 440 |
 | `land:BY_RIWA_INGOLSTADT_GD` | Stadt Ingolstadt (über RIWA GIS) | keine-angabe | 435 |
-| `stadt:REGENSBURG` | Stadt Regensburg | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 337 |
+| `stadt:REGENSBURG` | Stadt Regensburg | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 335 |
 | `land:BY_RIWA_LANDAU_GD` | Stadt Landau a. d. Isar (über RIWA GIS) | keine-angabe | 322 |
 | `land:BY_RIWA_RUHSTORF_GD` | Markt Ruhstorf a. d. Rott (über RIWA GIS) | keine-angabe | 275 |
 | `stadt:FUERTH` | Stadt Fürth | keine-angabe | 257 |
@@ -875,31 +875,32 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `stadt:MEMMINGEN` | Stadt Memmingen (CC BY 4.0) | [cc-by-4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | 170 |
 | `land:BY_RIWA_WALDKRAIBURG_GD` | Stadt Waldkraiburg (über RIWA GIS) | keine-angabe | 148 |
 | `reg:121` | Amberg | keine-angabe | 124 |
-| `land:BY_RIWA_SCHOENAU_GD` | Gemeinde Schönau a. Königssee (über RIWA GIS) | keine-angabe | 113 |
-| `land:BY_RIWA_ZUSMARSHAUSEN_GD` | Markt Zusmarshausen (über RIWA GIS) | keine-angabe | 93 |
+| `land:BY_RIWA_SCHOENAU_GD` | Gemeinde Schönau a. Königssee (über RIWA GIS) | keine-angabe | 114 |
+| `land:BY_RIWA_ZUSMARSHAUSEN_GD` | Markt Zusmarshausen (über RIWA GIS) | keine-angabe | 92 |
 | `land:BY_RIWA_HENGERSBERG_GD` | Markt Hengersberg (über RIWA GIS) | keine-angabe | 90 |
 | `land:BY_RIWA_WEISENDORF_GD` | Markt Weisendorf (über RIWA GIS) | keine-angabe | 75 |
 | `land:BY_RIWA_BUCH_GD` | Gemeinde Buch a. Erlbach (über RIWA GIS) | keine-angabe | 73 |
+| `adapter:bayern_landesdienst_fein` | Bauleitpläne Bayern | [cc-by-nd-3.0-de](https://creativecommons.org/licenses/by-nd/3.0/de/) — **keine Bearbeitung** | 59 |
 | `land:BY_RIWA_HEINERSREUTH_GD` | Gemeinde Heinersreuth (über RIWA GIS) | keine-angabe | 55 |
 | `land:BY_RIWA_ARESING_GD` | Gemeinde Aresing (über RIWA GIS) | keine-angabe | 37 |
 | `land:BY_RIWA_WELLHEIM_GD` | Markt Wellheim (über RIWA GIS) | keine-angabe | 34 |
 | `land:BY_RIWA_OBERHAUSEN_GD` | Gemeinde Oberhausen (über RIWA GIS) | keine-angabe | 33 |
 | `reg:122` | Amberg | keine-angabe | 26 |
-| `land:BY_DIPLANUNG_VERFAHREN` | DiPlanung Bayern | [cc-by-nd-4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.de) — **keine Bearbeitung** | 6 |
+| `land:BY_DIPLANUNG_VERFAHREN` | DiPlanung Bayern | [cc-by-nd-4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.de) — **keine Bearbeitung** | 5 |
 | `stadt:ASCHAFFENBURG` | Stadt Aschaffenburg | keine-angabe | 4 |
 
 ## HB
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `code:HB` | Bremen | keine-angabe | 1.486 |
+| `code:HB` | Bremen | keine-angabe | 1.489 |
 | `land:HB_BHV` | Stadt Bremerhaven (Landesamt GeoInformation Bremen) | keine-angabe | 305 |
 
 ## HE
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `land:HE_FULDA` | Landkreis Fulda | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 2.588 |
+| `land:HE_FULDA` | Landkreis Fulda | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 2.596 |
 | `reg:31` | Kassel | keine-angabe | 2.191 |
 | `land:HE_WETTERAU` | Der Kreisausschuss des Wetteraukreises (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 2.177 |
 | `land:HE_GDI_LIMBURG_WEILBURG` | Der Kreisausschuss des Landkreises Limburg-Weilburg (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 1.463 |
@@ -907,7 +908,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `land:HE_GDI_BERGSTRASSE` | Der Kreisausschuss des Kreises Bergstraße (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 1.299 |
 | `stadt:FRANKFURT` | Stadtplanungsamt Frankfurt am Main (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 1.206 |
 | `land:HE_GDI_HOCHTAUNUS` | Der Kreisausschuss des Hochtaunuskreises (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 1.101 |
-| `stadt:WIESBADEN` | Landeshauptstadt Wiesbaden, Stadtplanungsamt (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 540 |
+| `stadt:WIESBADEN` | Landeshauptstadt Wiesbaden, Stadtplanungsamt (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 542 |
 | `reg:30` | Kassel | keine-angabe | 439 |
 | `land:HE_REGIONALVERBAND_FRM` | Regionalverband FrankfurtRheinMain | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 431 |
 | `stadt:DARMSTADT` | Wissenschaftsstadt Darmstadt (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 330 |
@@ -919,14 +920,15 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `land:HE_MARBURG_BIEDENKOPF_06534011` | Kirchhain (Geoservices Landkreis Marburg-Biedenkopf) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 187 |
 | `land:HE_NORDHESSEN_BAH` | Bad Hersfeld (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 182 |
 | `land:HE_NORDHESSEN_WHS` | Witzenhausen (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 182 |
-| `land:HE_NORDHESSEN_HOM` | Homberg (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 179 |
+| `land:HE_NORDHESSEN_HOM` | Homberg (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 180 |
 | `land:HE_GDI_HOFHEIM` | Kreisstadt Hofheim am Taunus (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 171 |
 | `land:HE_NORDHESSEN_FZL` | Fritzlar (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 171 |
+| `land:HE_NORDHESSEN_SWS` | Schwalmstadt (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 168 |
 | `land:HE_GDI_HANAU` | Stadt Hanau (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 167 |
-| `land:HE_NORDHESSEN_SWS` | Schwalmstadt (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 167 |
 | `land:HE_NORDHESSEN_BWI` | Bad Wildungen (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 156 |
 | `land:HE_VB_ALSFELD` | Stadt Alsfeld (Geoportal Vogelsberg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 154 |
 | `land:HE_GDI_DIETZENBACH` | Kreisstadt Dietzenbach (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 148 |
+| `land:HE_NORDHESSEN_WIL` | Willingen (Upland) (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 143 |
 | `land:HE_VB_SCHOTTEN` | Schotten, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 142 |
 | `land:HE_VB_SCHLITZ` | Schlitz, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 136 |
 | `land:HE_NORDHESSEN_FKB` | Burgwald /Frankenberg (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 132 |
@@ -935,7 +937,6 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `land:HE_GDI_OTZBERG` | Gemeinde Otzberg (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 126 |
 | `land:HE_GDI_OBER_RAMSTADT` | Stadt Ober-Ramstadt (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 125 |
 | `land:HE_NORDHESSEN_GDB` | Gudensberg (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 125 |
-| `land:HE_NORDHESSEN_WIL` | Willingen (Upland) (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 122 |
 | `land:HE_VB_MUECKE` | Gemeinde Mücke (Geoportal Vogelsberg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 121 |
 | `land:HE_GDI_ROSSDORF` | Gemeinde Roßdorf (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 118 |
 | `land:HE_NORDHESSEN_KOR` | Korbach (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 116 |
@@ -952,7 +953,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `land:HE_NORDHESSEN_NKH` | Neukirchen (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 98 |
 | `land:HE_MARBURG_BIEDENKOPF_06534010` | Gladenbach (Geoservices Landkreis Marburg-Biedenkopf) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 95 |
 | `land:HE_NORDHESSEN_BSA` | Bad Sooden-Allendorf (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 95 |
-| `land:HE_NORDHESSEN_FLB` | Felsberg (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 93 |
+| `land:HE_NORDHESSEN_FLB` | Felsberg (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 94 |
 | `land:HE_MARBURG_BIEDENKOPF_06534008` | Ebsdorfergrund (Geoservices Landkreis Marburg-Biedenkopf) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 91 |
 | `land:HE_NORDHESSEN_NIE` | Niederaula (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 91 |
 | `stadt:HUETTENBERG` | Gemeinde Hüttenberg | keine-angabe | 91 |
@@ -974,6 +975,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `land:HE_MARBURG_BIEDENKOPF_06534003` | Bad Endbach (Geoservices Landkreis Marburg-Biedenkopf) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 72 |
 | `land:HE_NORDHESSEN_GAL` | Großalmerode (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 72 |
 | `land:HE_MARBURG_BIEDENKOPF_06534020` | Weimar (Lahn) (Geoservices Landkreis Marburg-Biedenkopf) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 71 |
+| `land:HE_VB_GREBENHAIN` | Grebenhain, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 71 |
 | `land:HE_NORDHESSEN_DIS` | Diemelsee (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 70 |
 | `land:HE_NORDHESSEN_WAL` | Waldeck (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 70 |
 | `stadt:SCHOEFFENGRUND` | Gemeinde Schöffengrund | keine-angabe | 70 |
@@ -992,15 +994,14 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `land:HE_NORDHESSEN_EDT` | Edertal (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 60 |
 | `land:HE_NORDHESSEN_WAB` | Wabern (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 60 |
 | `land:HE_GROSS_GERAU_VEP` | Der Kreisausschuss des Kreises Groß-Gerau (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 56 |
+| `land:HE_NORDHESSEN_GXH` | Guxhagen (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 56 |
 | `land:HE_NORDHESSEN_VHL` | Vöhl (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 56 |
 | `land:HE_NORDHESSEN_BOR` | Borken (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 55 |
 | `land:HE_NORDHESSEN_BUR` | Burgwald /Frankenberg (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 55 |
-| `land:HE_NORDHESSEN_GXH` | Guxhagen (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 55 |
 | `land:HE_NORDHESSEN_DST` | Diemelstadt (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 54 |
 | `land:HE_VB_KIRTORF` | Kirtorf, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 54 |
 | `land:HE_NORDHESSEN_MHD` | Meinhard (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 53 |
 | `land:HE_GDI_MAINTAL` | Stadt Maintal (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 51 |
-| `land:HE_VB_GREBENHAIN` | Grebenhain, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 51 |
 | `land:HE_VB_ULRICHSTEIN` | Stadt Ulrichstein (Geoportal Vogelsberg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 51 |
 | `land:HE_NORDHESSEN_BAT` | Battenberg (Eder) (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 50 |
 | `land:HE_NORDHESSEN_WHL` | Wehretal (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 50 |
@@ -1013,9 +1014,9 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `land:HE_MARBURG_BIEDENKOPF_06534016` | Neustadt (Hessen) (Geoservices Landkreis Marburg-Biedenkopf) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 48 |
 | `land:HE_NORDHESSEN_MEI` | Meißner (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 48 |
 | `land:HE_NORDHESSEN_MFD` | Malsfeld (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 48 |
+| `land:HE_VB_GREBENAU` | Grebenau, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 48 |
 | `land:HE_NORDHESSEN_HAT` | Haunetal (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 47 |
 | `land:HE_NORDHESSEN_PHI` | Philippsthal (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 47 |
-| `land:HE_VB_GREBENAU` | Grebenau, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 47 |
 | `land:HE_VB_GEMUENDEN` | Gemünden (Felda), Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 46 |
 | `land:HE_NORDHESSEN_FRW` | Friedewald (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 44 |
 | `land:HE_NORDHESSEN_LDW` | Ludwigsau (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 43 |
@@ -1028,11 +1029,11 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `land:HE_MARBURG_BIEDENKOPF_06534017` | Rauschenberg (Geoservices Landkreis Marburg-Biedenkopf) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 37 |
 | `land:HE_NORDHESSEN_OBA` | Oberaula (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 36 |
 | `land:HE_VB_LAUTERTAL` | Lautertal (Vogelsberg), Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 36 |
+| `land:HE_VB_ROMROD` | Romrod, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 36 |
 | `land:HE_NORDHESSEN_BRH` | Breitenbach am Herzberg (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 34 |
 | `land:HE_NORDHESSEN_FRA` | Frankenau (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 34 |
 | `land:HE_NORDHESSEN_RGG` | Ringgau (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 34 |
 | `land:HE_VB_ANTRIFTTAL` | Antrifttal, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 34 |
-| `land:HE_VB_ROMROD` | Romrod, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 34 |
 | `land:HE_NORDHESSEN_GEW` | Gemünden (Wohra) (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 33 |
 | `land:HE_NORDHESSEN_LTF` | Lichtenfels (GDI-Nordhessen) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 33 |
 | `land:HE_VB_SCHWALMTAL` | Schwalmtal, Geoportal Vogelsberg | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 33 |
@@ -1069,26 +1070,26 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `code:MV` | Mecklenburg-Vorpommern | keine-angabe | 9.307 |
+| `code:MV` | Mecklenburg-Vorpommern | keine-angabe | 9.359 |
 
 ## NI
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `land:NI_RIWA_VIANOVIS` | Landkreise Cloppenburg, Vechta, Ammerland und Gemeinden (über RIWA GIS) | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 6.195 |
-| `land:NI_OSNABRUECK_KREIS` | Landkreis Osnabrück | keine-angabe | 2.466 |
+| `land:NI_RIWA_VIANOVIS` | Landkreise Cloppenburg, Vechta, Ammerland und Gemeinden (über RIWA GIS) | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 6.209 |
+| `land:NI_OSNABRUECK_KREIS` | Landkreis Osnabrück | keine-angabe | 2.474 |
 | `adapter:cuxhaven_kreis` | Landkreis Cuxhaven | keine-angabe | 2.406 |
 | `land:NI_HARBURG` | Landkreis Harburg (ITK Harburg) | keine-angabe | 2.281 |
-| `land:NI_LEER` | Landkreis Leer | keine-angabe | 2.188 |
-| `land:NI_DIEPHOLZ` | Landkreis Diepholz | keine-angabe | 2.179 |
+| `land:NI_LEER` | Landkreis Leer | keine-angabe | 2.191 |
+| `land:NI_DIEPHOLZ` | Landkreis Diepholz | keine-angabe | 2.185 |
 | `land:NI_ROTENBURG_MRH` | Geodateninfrastruktur der Metropolregion Hamburg, Landkreis Rotenburg/Wümme | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 2.105 |
-| `land:NI_STADE` | Landkreis Stade (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 1.954 |
+| `land:NI_STADE` | Landkreis Stade (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 1.955 |
 | `land:NI_AURICH` | Landkreis Aurich | keine-angabe | 1.566 |
 | `land:NI_HAMELN_PYRMONT` | Landkreis Hameln-Pyrmont und Gemeinden (CC BY-SA 4.0) | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 1.208 |
 | `land:NI_HEIDEKREIS` | Landkreis Heidekreis (CC BY 4.0) | [cc-by-4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | 1.204 |
 | `land:NI_HILDESHEIM_KREIS` | Landkreis Hildesheim | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 1.177 |
 | `reg:53` | Nienburg (Weser) | keine-angabe | 1.155 |
-| `land:NI_OSTERHOLZ` | Landkreis Osterholz (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 1.107 |
+| `land:NI_OSTERHOLZ` | Landkreis Osterholz (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 1.111 |
 | `land:NI_WOLFENBUETTEL` | Landkreis Wolfenbüttel | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 941 |
 | `reg:14` | Grafschaft Bentheim | keine-angabe | 730 |
 | `stadt:LINGEN` | Stadt Lingen (Ems) | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 690 |
@@ -1096,14 +1097,14 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `land:NI_SALZGITTER` | Stadt Salzgitter | keine-angabe | 661 |
 | `stadt:OLDENBURG` | Stadt Oldenburg (Oldb) (dl-de/by-2-0) | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 661 |
 | `land:NI_GARBSEN` | Stadt Garbsen | keine-angabe | 652 |
-| `reg:42` | Göttingen | keine-angabe | 640 |
-| `stadt:MEPPEN` | Stadt Meppen | keine-angabe | 618 |
-| `land:NI_LUECHOW_DANNENBERG` | Landkreis Lüchow-Dannenberg | keine-angabe | 607 |
+| `reg:42` | Göttingen | keine-angabe | 638 |
+| `stadt:MEPPEN` | Stadt Meppen | keine-angabe | 619 |
+| `land:NI_LUECHOW_DANNENBERG` | Landkreis Lüchow-Dannenberg | keine-angabe | 614 |
 | `land:NI_HILDESHEIM` | Stadt Hildesheim (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 561 |
 | `adapter:delmenhorst` | Stadt Delmenhorst (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 547 |
 | `land:NI_HAMELN` | Geodaten Hameln (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 531 |
-| `land:NI_NORDHORN` | Stadt Nordhorn | keine-angabe | 523 |
-| `reg:64` | Osnabrück | keine-angabe | 503 |
+| `land:NI_NORDHORN` | Stadt Nordhorn | keine-angabe | 525 |
+| `reg:64` | Osnabrück | keine-angabe | 504 |
 | `land:NI_GOSLAR` | Stadt Goslar | keine-angabe | 488 |
 | `land:NI_WOLFSBURG` | Stadt Wolfsburg (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 469 |
 | `land:NI_NEUSTADT_RBGE` | Stadt Neustadt am Rübenberge | keine-angabe | 399 |
@@ -1111,14 +1112,14 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `land:NI_CUXHAVEN` | Stadt Cuxhaven | keine-angabe | 373 |
 | `land:NI_LANGENHAGEN` | Stadt Langenhagen | keine-angabe | 353 |
 | `land:NI_WOLFENBUETTEL_STADT` | Stadt Wolfenbüttel (Geoportal Landkreis Wolfenbüttel) | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 351 |
-| `adapter:nolis_schaumburg` | Landkreis Schaumburg (SG Niedernwöhren, SG Sachsenhagen, Stadt Obernkirchen) | keine-angabe | 349 |
+| `adapter:nolis_schaumburg` | Landkreis Schaumburg (SG Niedernwöhren, SG Sachsenhagen, Stadt Obernkirchen) | keine-angabe | 350 |
 | `reg:13` | Verden | keine-angabe | 341 |
 | `stadt:PAPENBURG` | Stadt Papenburg | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 341 |
 | `land:NI_NORTHEIM` | Stadt Northeim | keine-angabe | 336 |
 | `govconnect:org.81.aced332f` | Gemeinde Edewecht (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 325 |
-| `stadt:EMDEN` | Stadt Emden | keine-angabe | 322 |
+| `stadt:EMDEN` | Stadt Emden | keine-angabe | 323 |
 | `stadt:PAPENBURG_AENDERUNGEN` | Stadt Papenburg | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 322 |
-| `land:NI_MELLE` | Stadt Melle | keine-angabe | 311 |
+| `land:NI_MELLE` | Stadt Melle | keine-angabe | 313 |
 | `govconnect:org.68.6cd7dae6` | Gemeinde Wardenburg (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 310 |
 | `land:NI_BURGWEDEL` | Stadt Burgwedel | keine-angabe | 310 |
 | `adapter:nolis_barsinghausen` | Stadt Barsinghausen | keine-angabe | 308 |
@@ -1131,7 +1132,7 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `adapter:nolis_sehnde` | Stadt Sehnde | keine-angabe | 263 |
 | `land:NI_GANDERKESEE` | Gemeinde Ganderkesee | keine-angabe | 257 |
 | `adapter:nolis_wunstorf` | Stadt Wunstorf | keine-angabe | 255 |
-| `govconnect:org.45.ccdc84de` | Stadt Celle (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 223 |
+| `govconnect:org.45.ccdc84de` | Stadt Celle (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 233 |
 | `govconnect:org.62.12109ae9` | Samtgemeinde Velpke (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 219 |
 | `land:NI_UETZE` | Gemeinde Uetze | keine-angabe | 208 |
 | `adapter:nolis_springe` | Stadt Springe | keine-angabe | 200 |
@@ -1139,31 +1140,31 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 | `govconnect:org.59.12f56864` | Stadt Königslutter am Elm (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 197 |
 | `land:NI_LUENEBURG_SAMTGEMEINDE_SCHARNEBECK` | Samtgemeinde Scharnebeck (Geoportal Landkreis Lüneburg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 187 |
 | `govconnect:org.78.70c641e2` | Gemeinde Apen (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 183 |
+| `land:NI_LUENEBURG_SAMTGEMEINDE_BARDOWICK` | Samtgemeinde Bardowick (Geoportal Landkreis Lüneburg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 183 |
 | `land:NI_ILSEDE` | Gemeinde Ilsede | keine-angabe | 182 |
-| `land:NI_LUENEBURG_SAMTGEMEINDE_BARDOWICK` | Samtgemeinde Bardowick (Geoportal Landkreis Lüneburg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 182 |
 | `adapter:nolis_burgdorf` | Stadt Burgdorf | keine-angabe | 180 |
 | `land:NI_WATHLINGEN` | Samtgemeinde Wathlingen | keine-angabe | 175 |
 | `govconnect:org.103.38cabe46` | Gemeinde Großenkneten (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 172 |
 | `land:NI_LUENEBURG_SAMTGEMEINDE_GELLERSEN` | Samtgemeinde Gellersen (Geoportal Landkreis Lüneburg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 170 |
 | `adapter:nolis_wedemark` | Gemeinde Wedemark | keine-angabe | 169 |
-| `adapter:nolis_ronnenberg` | Stadt Ronnenberg | keine-angabe | 165 |
+| `adapter:nolis_ronnenberg` | Stadt Ronnenberg | keine-angabe | 168 |
 | `land:NI_MUNSTER` | Stadt Munster | keine-angabe | 160 |
+| `land:NI_GROSSEFEHN` | Gemeinde Großefehn | keine-angabe | 159 |
 | `govconnect:org.100.9d168fa1` | Gemeinde Hatten (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 156 |
+| `govconnect:org.110.3bcaba1f` | Samtgemeinde Harpstedt (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 155 |
 | `land:NI_LUENEBURG_SAMTGEMEINDE_ILMENAU` | Samtgemeinde Ilmenau (Geoportal Landkreis Lüneburg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 154 |
-| `govconnect:org.110.3bcaba1f` | Samtgemeinde Harpstedt (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 153 |
 | `govconnect:org.111.1986d73c` | Stadt Pattensen (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 150 |
 | `adapter:nolis_bergen` | Stadt Bergen | keine-angabe | 147 |
 | `land:NI_TWIST` | Gemeinde Twist | keine-angabe | 144 |
 | `govconnect:org.63.c5e2d009` | Gemeinde Lehre (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 141 |
-| `land:NI_GROSSEFEHN` | Gemeinde Großefehn | keine-angabe | 130 |
-| `reg:52` | Nienburg (Weser) | keine-angabe | 129 |
+| `reg:52` | Nienburg (Weser) | keine-angabe | 130 |
 | `adapter:nolis_achim` | Stadt Achim | keine-angabe | 128 |
 | `govconnect:org.142.70944daa` | Gemeinde Dötlingen (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 117 |
-| `land:NI_LUENEBURG_SAMTGEMEINDE_AMELINGHAUSEN` | Samtgemeinde Amelinghausen (Geoportal Landkreis Lüneburg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 112 |
+| `land:NI_LUENEBURG_SAMTGEMEINDE_AMELINGHAUSEN` | Samtgemeinde Amelinghausen (Geoportal Landkreis Lüneburg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 113 |
 | `land:NI_LUENEBURG_SAMTGEMEINDE_OSTHEIDE` | Samtgemeinde Ostheide (Geoportal Landkreis Lüneburg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 110 |
 | `govconnect:org.64.d36bb6b6` | Stadt Schöningen (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 108 |
+| `land:NI_HEIDEKREIS_SATZUNGEN` | Landkreis Heidekreis (CC BY 4.0) | [cc-by-4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | 101 |
 | `govconnect:org.65.d0edd773` | Samtgemeinde Nord-Elm (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 100 |
-| `land:NI_HEIDEKREIS_SATZUNGEN` | Landkreis Heidekreis (CC BY 4.0) | [cc-by-4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | 100 |
 | `land:NI_ROSCHE` | Samtgemeinde Rosche | keine-angabe | 99 |
 | `land:NI_LUENEBURG_GEMEINDE_ADENDORF` | Gemeinde Adendorf (Geoportal Landkreis Lüneburg) | amtliches-werk — Quelle eingeschränkt: `nicht_kommerziell` | 97 |
 | `govconnect:org.113.83984a46` | Gemeinde Hude (Oldb) (über GovConnect) | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 88 |
@@ -1182,48 +1183,48 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `code:NW` | Land NRW (2026), Datenlizenz Deutschland – Namensnennung – Version 2.0 | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 62.580 |
-| `land:NW_SATZUNGEN` | Land NRW (2026), Datenlizenz Deutschland – Namensnennung – Version 2.0 | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 2.275 |
-| `stadt:DUESSELDORF` | Landeshauptstadt Düsseldorf | keine-angabe | 1.986 |
+| `code:NW` | Land NRW (2026), Datenlizenz Deutschland – Namensnennung – Version 2.0 | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 66.210 |
+| `land:NW_SATZUNGEN` | Land NRW (2026), Datenlizenz Deutschland – Namensnennung – Version 2.0 | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 2.419 |
+| `stadt:DUESSELDORF` | Landeshauptstadt Düsseldorf | keine-angabe | 1.987 |
 | `land:NW_LIPPE` | Kreis Lippe | keine-angabe | 1.866 |
 | `stadt:BONN` | Bundesstadt Bonn | [cc0-1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.de) | 1.127 |
-| `adapter:hamm` | Stadt Hamm | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 932 |
+| `adapter:hamm` | Stadt Hamm | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 933 |
 | `stadt:GUETERSLOH_BESTAND` | Stadt Gütersloh (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 889 |
-| `land:NW_RHEIN_BERG` | © GIS Rheinisch-Bergischer Kreis | keine-angabe | 884 |
-| `land:NW_STEINFURT` | Kreis Steinfurt (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 779 |
+| `land:NW_RHEIN_BERG` | © GIS Rheinisch-Bergischer Kreis | keine-angabe | 885 |
+| `land:NW_STEINFURT` | Kreis Steinfurt (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 795 |
 | `stadt:WUPPERTAL` | Stadt Wuppertal (CC BY-ND 4.0) | [cc-by-nd-4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.de) — **keine Bearbeitung** | 692 |
 | `stadt:PADERBORN` | Stadt Paderborn (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 603 |
 | `land:NW_BORKEN` | © Kreis Borken, Fachbereich Geoinformation und Liegenschaftskataster | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 591 |
-| `stadt:GREVENBROICH` | Stadt Grevenbroich (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 563 |
+| `stadt:GREVENBROICH` | Stadt Grevenbroich (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 564 |
 | `stadt:TELGTE` | Stadt Telgte | keine-angabe | 416 |
 | `stadt:SOLINGEN` | Stadt Solingen | keine-angabe | 340 |
 | `land:NW_RVR` | Regionalverband Ruhr (RVR), Bebauungsplanübersicht Metropole Ruhr | [dl-de/zero-2-0](https://www.govdata.de/dl-de/zero-2-0) | 324 |
-| `stadt:HUECKELHOVEN` | Stadt Hückelhoven | keine-angabe | 312 |
+| `stadt:HUECKELHOVEN` | Stadt Hückelhoven | keine-angabe | 313 |
 | `adapter:siegburg` | Stadt Siegburg | keine-angabe | 304 |
 | `adapter:dueren` | Stadt Düren | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 264 |
 | `stadt:BEDBURG` | Stadt Bedburg | keine-angabe | 256 |
 | `stadt:HOERSTEL` | Stadt Hörstel | keine-angabe | 256 |
 | `stadt:BAD_SALZUFLEN` | Stadt Bad Salzuflen | keine-angabe | 246 |
-| `stadt:WERL` | Stadt Werl | keine-angabe | 221 |
+| `stadt:WERL` | Stadt Werl | keine-angabe | 225 |
 | `stadt:ERFTSTADT` | Stadt Erftstadt | keine-angabe | 215 |
-| `stadt:IBBENBUEREN` | Stadt Ibbenbüren | keine-angabe | 209 |
+| `stadt:IBBENBUEREN` | Stadt Ibbenbüren | keine-angabe | 210 |
 | `stadt:LEVERKUSEN` | Stadt Leverkusen | keine-angabe | 208 |
 | `stadt:ROMMERSKIRCHEN` | Gemeinde Rommerskirchen | keine-angabe | 199 |
 | `adapter:plettenberg` | Stadt Plettenberg | keine-angabe | 193 |
 | `stadt:METTMANN` | Stadt Mettmann | keine-angabe | 175 |
-| `stadt:KREUZAU` | Gemeinde Kreuzau | keine-angabe | 166 |
+| `stadt:KREUZAU` | Gemeinde Kreuzau | keine-angabe | 168 |
 | `adapter:nolis_rhede` | Stadt Rhede | keine-angabe | 163 |
 | `stadt:ALFTER` | Gemeinde Alfter | keine-angabe | 142 |
 | `stadt:SELFKANT` | Gemeinde Selfkant | keine-angabe | 130 |
+| `stadt:GANGELT` | Gemeinde Gangelt | keine-angabe | 129 |
 | `stadt:WASSENBERG` | Stadt Wassenberg | keine-angabe | 129 |
-| `stadt:GANGELT` | Gemeinde Gangelt | keine-angabe | 127 |
-| `stadt:KAMEN` | Stadt Kamen | keine-angabe | 124 |
-| `land:NW_BORKEN_RAESFELD` | © Kreis Borken, Fachbereich Geoinformation und Liegenschaftskataster | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 123 |
-| `stadt:WARSTEIN` | Stadt Warstein | keine-angabe | 115 |
+| `stadt:KAMEN` | Stadt Kamen | keine-angabe | 125 |
+| `stadt:WARSTEIN` | Stadt Warstein | keine-angabe | 114 |
 | `stadt:STEINHAGEN` | Gemeinde Steinhagen | keine-angabe | 109 |
 | `stadt:JUELICH` | Stadt Jülich | keine-angabe | 100 |
 | `stadt:HARSEWINKEL` | Stadt Harsewinkel | keine-angabe | 90 |
-| `stadt:SCHLOSS_HOLTE` | Stadt Schloß Holte-Stukenbrock | keine-angabe | 81 |
+| `stadt:SCHLOSS_HOLTE` | Stadt Schloß Holte-Stukenbrock | keine-angabe | 82 |
+| `land:NW_BORKEN_RAESFELD` | © Kreis Borken, Fachbereich Geoinformation und Liegenschaftskataster | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 31 |
 | `stadt:LEVERKUSEN_VEP` | Stadt Leverkusen | keine-angabe | 20 |
 | `stadt:GUETERSLOH` | Stadt Gütersloh | keine-angabe | 14 |
 
@@ -1231,28 +1232,30 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `code:RP` | GDI-RP, Bebauungspläne der Kommunen (Kommunaler Server) | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 14.265 |
-| `adapter:bad_kreuznach` | © Landkreis Bad Kreuznach | keine-angabe | 2.108 |
-| `land:RP_MAINZ_BINGEN` | Landkreis Mainz-Bingen | keine-angabe | 2.015 |
+| `code:RP` | GDI-RP, Bebauungspläne der Kommunen (Kommunaler Server) | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 14.307 |
+| `adapter:bad_kreuznach` | © Landkreis Bad Kreuznach | keine-angabe | 2.111 |
+| `land:RP_MAINZ_BINGEN` | Landkreis Mainz-Bingen | keine-angabe | 2.016 |
 | `stadt:TRIER` | Stadt Trier (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 372 |
 | `vg:SELTERS_WW` | Verbandsgemeinde Selters (Westerwald) | keine-angabe | 226 |
-| `vg:KANDEL` | Verbandsgemeinde Kandel | keine-angabe | 205 |
+| `vg:KANDEL` | Verbandsgemeinde Kandel | keine-angabe | 207 |
 | `vg:RENGSDORF_WALDBREITBACH` | Verbandsgemeinde Rengsdorf-Waldbreitbach | keine-angabe | 189 |
-| `stadt:NEUSTADT_WEINSTRASSE` | Stadt Neustadt an der Weinstraße (CC BY 3.0 DE) | [cc-by-3.0-de](https://creativecommons.org/licenses/by/3.0/de/) | 129 |
+| `stadt:NEUSTADT_WEINSTRASSE` | Stadt Neustadt an der Weinstraße (CC BY 3.0 DE) | [cc-by-3.0-de](https://creativecommons.org/licenses/by/3.0/de/) | 128 |
 | `stadt:LANDAU_PFALZ` | Stadt Landau in der Pfalz (CC BY 3.0 DE) | [cc-by-3.0-de](https://creativecommons.org/licenses/by/3.0/de/) | 98 |
 
 ## SH
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `land:SH_NORDFRIESLAND` | Kreis Nordfriesland | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 3.176 |
-| `land:SH_OSTHOLSTEIN` | Kreis Ostholstein (CC BY-ND 4.0) | [cc-by-nd-4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.de) — **keine Bearbeitung** | 2.766 |
+| `land:SH_NORDFRIESLAND` | Kreis Nordfriesland | amtliches-werk — Quelle eingeschränkt: `genehmigung` | 3.196 |
+| `land:SH_OSTHOLSTEIN` | Kreis Ostholstein (CC BY-ND 4.0) | [cc-by-nd-4.0](https://creativecommons.org/licenses/by-nd/4.0/deed.de) — **keine Bearbeitung** | 2.775 |
+| `land:SH_SEGEBERG` | Kreis Segeberg | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 2.691 |
+| `land:SH_STORMARN` | Kreis Stormarn (cc-by-nd-4.0) | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 2.539 |
 | `land:SH_SCHLESWIG_FLENSBURG` | Kreis Schleswig-Flensburg | keine-angabe | 2.360 |
 | `land:SH_HERZOGTUM_LAUENBURG` | Kreis Herzogtum Lauenburg | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 1.668 |
-| `land:SH_PLOEN` | Kreis Plön (dl-de/by-2-0) | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 1.224 |
+| `land:SH_PLOEN` | Kreis Plön (dl-de/by-2-0) | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 1.230 |
 | `land:SH_STEINBURG_MRH` | Kreis Steinburg | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 623 |
 | `stadt:FLENSBURG` | Stadt Flensburg | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 402 |
-| `code:SH` | Schleswig-Holstein | keine-angabe | 375 |
+| `code:SH` | Schleswig-Holstein | keine-angabe | 373 |
 | `land:SH_NORDERSTEDT` | Herausgeber: Stadtverwaltung Norderstedt (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 363 |
 | `stadt:KIEL` | © Landeshauptstadt Kiel (CC BY 4.0) | [cc-by-4.0](https://creativecommons.org/licenses/by/4.0/deed.de) | 272 |
 | `land:SH_PREETZ` | Stadt Preetz / Kreis Plön (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 196 |
@@ -1301,12 +1304,12 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `code:SN` | Sachsen (RAPIS) | keine-angabe | 7.290 |
-| `land:SN_RAPIS_PLANUNG` | Landesdirektion Sachsen, Digitales Raumordnungskataster (RAPIS) | keine-angabe | 692 |
-| `stadt:LEIPZIG` | Stadt Leipzig, Stadtplanungsamt (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 402 |
+| `code:SN` | Sachsen (RAPIS) | keine-angabe | 7.320 |
+| `land:SN_RAPIS_PLANUNG` | Landesdirektion Sachsen, Digitales Raumordnungskataster (RAPIS) | keine-angabe | 690 |
+| `stadt:LEIPZIG` | Stadt Leipzig, Stadtplanungsamt (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 401 |
 | `land:SN_RAPIS_SATZUNGEN` | Landesdirektion Sachsen, Digitales Raumordnungskataster (RAPIS) | keine-angabe | 356 |
 | `stadt:CHEMNITZ` | Stadt Chemnitz (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 261 |
-| `reg:109` | Dresden | keine-angabe | 125 |
+| `reg:109` | Dresden | keine-angabe | 120 |
 | `stadt:DRESDEN_SATZUNGEN` | Landeshauptstadt Dresden | keine-angabe | 31 |
 | `stadt:ZWICKAU` | Stadt Zwickau (dl-de/by-2-0) | [dl-de/by-2-0](https://www.govdata.de/dl-de/by-2-0) | 30 |
 | `adapter:nolis_wurzen` | Stadt Wurzen | keine-angabe | 8 |
@@ -1315,12 +1318,12 @@ Für alle Quellen gilt: **Die Daten wurden geändert** — Sachdaten entfernt, d
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `land:ST_ARIS` | ARIS — Ministerium für Infrastruktur und Digitales Sachsen-Anhalt | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 5.560 |
-| `code:ST` | XPlanung-Plattform Sachsen-Anhalt (LVermGeo ST); Bebauungspläne der Gemeinden | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 2.487 |
-| `land:ST_ALTMARK` | Region Altmark | keine-angabe | 236 |
+| `land:ST_ARIS` | ARIS — Ministerium für Infrastruktur und Digitales Sachsen-Anhalt | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 5.603 |
+| `code:ST` | XPlanung-Plattform Sachsen-Anhalt (LVermGeo ST); Bebauungspläne der Gemeinden | amtliches-werk — Quelle eingeschränkt: `lizenz_unklar` | 2.562 |
+| `land:ST_ALTMARK` | Region Altmark | keine-angabe | 239 |
 
 ## TH
 
 | Schlüssel | Bereitsteller | Lizenz | Pläne |
 |---|---|---|---:|
-| `code:TH` | Thüringen | keine-angabe | 6.355 |
+| `code:TH` | Thüringen | keine-angabe | 6.385 |

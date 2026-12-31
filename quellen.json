@@ -9,7 +9,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 7889
+  "plaene": 7922
  },
  {
   "schluessel": "land:BB_SPREE_NEISSE",
@@ -33,7 +33,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 146
+  "plaene": 150
  },
  {
   "schluessel": "land:BB_PRIGNITZ_SATZUNGEN",
@@ -81,7 +81,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 4
+  "plaene": 5
  },
  {
   "schluessel": "code:BE",
@@ -98,11 +98,11 @@
  {
   "schluessel": "code:BW",
   "land": "BW",
-  "bereitsteller": "Baden-Württemberg",
+  "bereitsteller": "© Daten aus dem Geoportal Raumordnung Baden-Württemberg",
   "herausgeber": "Baden-Württemberg",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
+  "lizenz": "dl-de/by-2-0",
+  "lizenz_angegeben": "dl-de/by-2-0",
+  "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
   "plaene": 28649
@@ -117,7 +117,7 @@
   "lizenz_url": "https://creativecommons.org/licenses/by/4.0/deed.de",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 3308
+  "plaene": 3317
  },
  {
   "schluessel": "land:BW_ALB_DONAU",
@@ -129,7 +129,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2578
+  "plaene": 2579
  },
  {
   "schluessel": "stadt:WAIBLINGEN",
@@ -158,13 +158,13 @@
  {
   "schluessel": "stadt:KARLSRUHE",
   "land": "BW",
-  "bereitsteller": "Stadt Karlsruhe, Liegenschaftsamt",
+  "bereitsteller": "Stadt Karlsruhe, Liegenschaftsamt (geoportal.karlsruhe.de/bplan), Datenlizenz Deutschland – Namensnennung – Version 2.0",
   "herausgeber": "Stadt Karlsruhe, Liegenschaftsamt",
-  "lizenz": "amtliches-werk",
-  "lizenz_angegeben": "genehmigungspflichtig",
-  "lizenz_url": null,
+  "lizenz": "dl-de/by-2-0",
+  "lizenz_angegeben": "dl-de/by-2-0",
+  "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
-  "einschraenkung": "genehmigung",
+  "einschraenkung": null,
   "plaene": 677
  },
  {
@@ -297,7 +297,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 411
+  "plaene": 412
  },
  {
   "schluessel": "haleconnect:948",
@@ -684,22 +684,22 @@
   "plaene": 196
  },
  {
-  "schluessel": "kommone:438",
+  "schluessel": "kommone:128",
   "land": "BW",
-  "bereitsteller": "Stadt Ettlingen (über Komm.ONE)",
-  "herausgeber": "Stadt Ettlingen",
+  "bereitsteller": "Stadt Murrhardt (über Komm.ONE)",
+  "herausgeber": "Stadt Murrhardt",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 194
+  "plaene": 193
  },
  {
-  "schluessel": "kommone:128",
+  "schluessel": "kommone:438",
   "land": "BW",
-  "bereitsteller": "Stadt Murrhardt (über Komm.ONE)",
-  "herausgeber": "Stadt Murrhardt",
+  "bereitsteller": "Stadt Ettlingen (über Komm.ONE)",
+  "herausgeber": "Stadt Ettlingen",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -933,7 +933,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 170
+  "plaene": 171
  },
  {
   "schluessel": "kommone:462",
@@ -1812,6 +1812,18 @@
   "plaene": 114
  },
  {
+  "schluessel": "kommone:126",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Untergruppenbach (über Komm.ONE)",
+  "herausgeber": "Gemeinde Untergruppenbach",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 113
+ },
+ {
   "schluessel": "kommone:137",
   "land": "BW",
   "bereitsteller": "Gemeinde Löchgau (über Komm.ONE)",
@@ -1828,18 +1840,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Illerkirchberg (über Komm.ONE)",
   "herausgeber": "Gemeinde Illerkirchberg",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 112
- },
- {
-  "schluessel": "kommone:126",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Untergruppenbach (über Komm.ONE)",
-  "herausgeber": "Gemeinde Untergruppenbach",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -1876,6 +1876,18 @@
   "land": "BW",
   "bereitsteller": "Gemeindeverwaltungsverband Bad Buchau (über hale»connect)",
   "herausgeber": "Gemeindeverwaltungsverband Bad Buchau",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 111
+ },
+ {
+  "schluessel": "kommone:133",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Sersheim (über Komm.ONE)",
+  "herausgeber": "Gemeinde Sersheim",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -1924,18 +1936,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde St. Johann (über hale»connect)",
   "herausgeber": "Gemeinde St. Johann",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 110
- },
- {
-  "schluessel": "kommone:133",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Sersheim (über Komm.ONE)",
-  "herausgeber": "Gemeinde Sersheim",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -2064,6 +2064,18 @@
   "plaene": 107
  },
  {
+  "schluessel": "kommone:291",
+  "land": "BW",
+  "bereitsteller": "Stadt Meßkirch (über Komm.ONE)",
+  "herausgeber": "Stadt Meßkirch",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 107
+ },
+ {
   "schluessel": "kommone:322",
   "land": "BW",
   "bereitsteller": "Gemeinde Nordheim (über Komm.ONE)",
@@ -2092,18 +2104,6 @@
   "land": "BW",
   "bereitsteller": "Stadt Rottweil (über hale»connect)",
   "herausgeber": "Stadt Rottweil",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 106
- },
- {
-  "schluessel": "kommone:291",
-  "land": "BW",
-  "bereitsteller": "Stadt Meßkirch (über Komm.ONE)",
-  "herausgeber": "Stadt Meßkirch",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -2196,18 +2196,6 @@
   "plaene": 104
  },
  {
-  "schluessel": "kommone:527",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Edingen-Neckarhausen (über Komm.ONE)",
-  "herausgeber": "Gemeinde Edingen-Neckarhausen",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 104
- },
- {
   "schluessel": "stadt:ESSLINGEN_ALTBESTAND",
   "land": "BW",
   "bereitsteller": "Stadt Esslingen a.N., Stadtplanungsamt, www.esslingen.de",
@@ -2272,6 +2260,18 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Untermünkheim (über Komm.ONE)",
   "herausgeber": "Gemeinde Untermünkheim",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 101
+ },
+ {
+  "schluessel": "kommone:527",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Edingen-Neckarhausen (über Komm.ONE)",
+  "herausgeber": "Gemeinde Edingen-Neckarhausen",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -2496,6 +2496,18 @@
   "plaene": 93
  },
  {
+  "schluessel": "kommone:265",
+  "land": "BW",
+  "bereitsteller": "Stadt Rosenfeld (über Komm.ONE)",
+  "herausgeber": "Stadt Rosenfeld",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 92
+ },
+ {
   "schluessel": "kommone:29",
   "land": "BW",
   "bereitsteller": "Gemeinde Tamm (über Komm.ONE)",
@@ -2568,18 +2580,6 @@
   "plaene": 91
  },
  {
-  "schluessel": "kommone:265",
-  "land": "BW",
-  "bereitsteller": "Stadt Rosenfeld (über Komm.ONE)",
-  "herausgeber": "Stadt Rosenfeld",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 90
- },
- {
   "schluessel": "kommone:592",
   "land": "BW",
   "bereitsteller": "Gemeinde Steinen (über Komm.ONE)",
@@ -2608,6 +2608,18 @@
   "land": "BW",
   "bereitsteller": "Stadt Wernau (Neckar) (über Komm.ONE)",
   "herausgeber": "Stadt Wernau (Neckar)",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 90
+ },
+ {
+  "schluessel": "kommone:785.70fa9e8b",
+  "land": "BW",
+  "bereitsteller": "Stadt Alpirsbach (über Komm.ONE)",
+  "herausgeber": "Stadt Alpirsbach",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -2724,6 +2736,18 @@
   "plaene": 86
  },
  {
+  "schluessel": "kommone:355",
+  "land": "BW",
+  "bereitsteller": "Stadt Lörrach (über Komm.ONE)",
+  "herausgeber": "Stadt Lörrach",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 86
+ },
+ {
   "schluessel": "kommone:607",
   "land": "BW",
   "bereitsteller": "Stadt Osterburken (über Komm.ONE)",
@@ -2764,18 +2788,6 @@
   "land": "BW",
   "bereitsteller": "Stadt Hockenheim (über Komm.ONE)",
   "herausgeber": "Stadt Hockenheim",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 85
- },
- {
-  "schluessel": "kommone:355",
-  "land": "BW",
-  "bereitsteller": "Stadt Lörrach (über Komm.ONE)",
-  "herausgeber": "Stadt Lörrach",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -2940,6 +2952,18 @@
   "plaene": 81
  },
  {
+  "schluessel": "kommone:480",
+  "land": "BW",
+  "bereitsteller": "Stadt Eppelheim (über Komm.ONE)",
+  "herausgeber": "Stadt Eppelheim",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 81
+ },
+ {
   "schluessel": "kommone:517",
   "land": "BW",
   "bereitsteller": "Gemeinde Marxzell (über Komm.ONE)",
@@ -2980,18 +3004,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Wolfschlugen (über Komm.ONE)",
   "herausgeber": "Gemeinde Wolfschlugen",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 80
- },
- {
-  "schluessel": "kommone:480",
-  "land": "BW",
-  "bereitsteller": "Stadt Eppelheim (über Komm.ONE)",
-  "herausgeber": "Stadt Eppelheim",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -3324,6 +3336,18 @@
   "plaene": 75
  },
  {
+  "schluessel": "kommone:798",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Salach (über Komm.ONE)",
+  "herausgeber": "Gemeinde Salach",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 75
+ },
+ {
   "schluessel": "haleconnect:1056",
   "land": "BW",
   "bereitsteller": "Gemeinde Böbingen an der Rems (über hale»connect)",
@@ -3432,6 +3456,30 @@
   "plaene": 72
  },
  {
+  "schluessel": "kommone:655",
+  "land": "BW",
+  "bereitsteller": "Stadt Furtwangen im Schwarzwald (über Komm.ONE)",
+  "herausgeber": "Stadt Furtwangen im Schwarzwald",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 72
+ },
+ {
+  "schluessel": "kommone:788",
+  "land": "BW",
+  "bereitsteller": "Stadt Horb am Neckar (über Komm.ONE)",
+  "herausgeber": "Stadt Horb am Neckar",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 72
+ },
+ {
   "schluessel": "kommone:792",
   "land": "BW",
   "bereitsteller": "Gemeinde Königsfeld im Schwarzwald (über Komm.ONE)",
@@ -3480,10 +3528,10 @@
   "plaene": 71
  },
  {
-  "schluessel": "kommone:655",
+  "schluessel": "kommone:548",
   "land": "BW",
-  "bereitsteller": "Stadt Furtwangen im Schwarzwald (über Komm.ONE)",
-  "herausgeber": "Stadt Furtwangen im Schwarzwald",
+  "bereitsteller": "Gemeinde Hardthausen am Kocher (über Komm.ONE)",
+  "herausgeber": "Gemeinde Hardthausen am Kocher",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -3508,18 +3556,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Muggensturm (über Komm.ONE)",
   "herausgeber": "Gemeinde Muggensturm",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 70
- },
- {
-  "schluessel": "kommone:548",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Hardthausen am Kocher (über Komm.ONE)",
-  "herausgeber": "Gemeinde Hardthausen am Kocher",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -3960,18 +3996,6 @@
   "plaene": 61
  },
  {
-  "schluessel": "kommone:798",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Salach (über Komm.ONE)",
-  "herausgeber": "Gemeinde Salach",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 61
- },
- {
   "schluessel": "haleconnect:1213",
   "land": "BW",
   "bereitsteller": "Gemeinde Bad Überkingen (über hale»connect)",
@@ -4272,6 +4296,18 @@
   "plaene": 56
  },
  {
+  "schluessel": "kommone:139",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Elztal (über Komm.ONE)",
+  "herausgeber": "Gemeinde Elztal",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 55
+ },
+ {
   "schluessel": "kommone:182",
   "land": "BW",
   "bereitsteller": "Gemeinde Mutlangen (über Komm.ONE)",
@@ -4324,18 +4360,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Iggingen (über Komm.ONE)",
   "herausgeber": "Gemeinde Iggingen",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 54
- },
- {
-  "schluessel": "kommone:139",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Elztal (über Komm.ONE)",
-  "herausgeber": "Gemeinde Elztal",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -5112,6 +5136,18 @@
   "plaene": 43
  },
  {
+  "schluessel": "haleconnect:1477",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Vöhringen (BW) (über hale»connect)",
+  "herausgeber": "Gemeinde Vöhringen (BW)",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 43
+ },
+ {
   "schluessel": "kommone:160",
   "land": "BW",
   "bereitsteller": "Gemeinde Merklingen (über Komm.ONE)",
@@ -5188,18 +5224,6 @@
   "land": "BW",
   "bereitsteller": "Amtzell (über hale»connect)",
   "herausgeber": "Amtzell",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 42
- },
- {
-  "schluessel": "haleconnect:1477",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Vöhringen (BW) (über hale»connect)",
-  "herausgeber": "Gemeinde Vöhringen (BW)",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -5308,6 +5332,18 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Bad Bellingen (über Komm.ONE)",
   "herausgeber": "Gemeinde Bad Bellingen",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 41
+ },
+ {
+  "schluessel": "kommone:431",
+  "land": "BW",
+  "bereitsteller": "Stadt Neuenburg am Rhein (über Komm.ONE)",
+  "herausgeber": "Stadt Neuenburg am Rhein",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -5484,6 +5520,18 @@
   "plaene": 39
  },
  {
+  "schluessel": "kommone:449",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Dotternhausen (über Komm.ONE)",
+  "herausgeber": "Gemeinde Dotternhausen",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 39
+ },
+ {
   "schluessel": "kommone:557",
   "land": "BW",
   "bereitsteller": "Gemeinde Altdorf (über Komm.ONE)",
@@ -5544,18 +5592,6 @@
   "plaene": 38
  },
  {
-  "schluessel": "kommone:449",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Dotternhausen (über Komm.ONE)",
-  "herausgeber": "Gemeinde Dotternhausen",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 38
- },
- {
   "schluessel": "kommone:611",
   "land": "BW",
   "bereitsteller": "Gemeinde Simmersfeld (über Komm.ONE)",
@@ -5572,18 +5608,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Schonach im Schwarzwald (über Komm.ONE)",
   "herausgeber": "Gemeinde Schonach im Schwarzwald",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 37
- },
- {
-  "schluessel": "kommone:431",
-  "land": "BW",
-  "bereitsteller": "Stadt Neuenburg am Rhein (über Komm.ONE)",
-  "herausgeber": "Stadt Neuenburg am Rhein",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -5784,6 +5808,18 @@
   "plaene": 34
  },
  {
+  "schluessel": "haleconnect:944",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Sontheim an der Brenz (über hale»connect)",
+  "herausgeber": "Gemeinde Sontheim an der Brenz",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 33
+ },
+ {
   "schluessel": "kommone:168",
   "land": "BW",
   "bereitsteller": "Gemeinde Hermaringen (über Komm.ONE)",
@@ -5830,18 +5866,6 @@
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
   "plaene": 33
- },
- {
-  "schluessel": "haleconnect:944",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Sontheim an der Brenz (über hale»connect)",
-  "herausgeber": "Gemeinde Sontheim an der Brenz",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 32
  },
  {
   "schluessel": "kommone:140",
@@ -6052,6 +6076,18 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Hessigheim (über Komm.ONE)",
   "herausgeber": "Gemeinde Hessigheim",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 30
+ },
+ {
+  "schluessel": "kommone:445",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Stetten am kalten Markt (über Komm.ONE)",
+  "herausgeber": "Gemeinde Stetten am kalten Markt",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -6288,18 +6324,6 @@
   "plaene": 28
  },
  {
-  "schluessel": "kommone:692",
-  "land": "BW",
-  "bereitsteller": "Stadt Langenau (über Komm.ONE)",
-  "herausgeber": "Stadt Langenau",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 28
- },
- {
   "schluessel": "haleconnect:932",
   "land": "BW",
   "bereitsteller": "Gemeinde Wört (über hale»connect)",
@@ -6340,6 +6364,18 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Gutach im Breisgau (über Komm.ONE)",
   "herausgeber": "Gemeinde Gutach im Breisgau",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 27
+ },
+ {
+  "schluessel": "kommone:692",
+  "land": "BW",
+  "bereitsteller": "Stadt Langenau (über Komm.ONE)",
+  "herausgeber": "Stadt Langenau",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -6600,18 +6636,6 @@
   "plaene": 24
  },
  {
-  "schluessel": "kommone:445",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Stetten am kalten Markt (über Komm.ONE)",
-  "herausgeber": "Gemeinde Stetten am kalten Markt",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 24
- },
- {
   "schluessel": "kommone:654",
   "land": "BW",
   "bereitsteller": "Stadt Trossingen (über Komm.ONE)",
@@ -6628,6 +6652,18 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Roigheim (über Komm.ONE)",
   "herausgeber": "Gemeinde Roigheim",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 24
+ },
+ {
+  "schluessel": "kommone:95",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Daisendorf (über Komm.ONE)",
+  "herausgeber": "Gemeinde Daisendorf",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -6688,18 +6724,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Immendingen an der Donau (über Komm.ONE)",
   "herausgeber": "Gemeinde Immendingen an der Donau",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 23
- },
- {
-  "schluessel": "kommone:785.70fa9e8b",
-  "land": "BW",
-  "bereitsteller": "Stadt Alpirsbach (über Komm.ONE)",
-  "herausgeber": "Stadt Alpirsbach",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -6936,6 +6960,18 @@
   "plaene": 20
  },
  {
+  "schluessel": "kommone:422",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Stegen (über Komm.ONE)",
+  "herausgeber": "Gemeinde Stegen",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 20
+ },
+ {
   "schluessel": "kommone:484",
   "land": "BW",
   "bereitsteller": "Gemeinde Erlenmoos (über Komm.ONE)",
@@ -6976,18 +7012,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Kieselbronn (über Komm.ONE)",
   "herausgeber": "Gemeinde Kieselbronn",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 20
- },
- {
-  "schluessel": "kommone:788",
-  "land": "BW",
-  "bereitsteller": "Stadt Horb am Neckar (über Komm.ONE)",
-  "herausgeber": "Stadt Horb am Neckar",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -7104,10 +7128,10 @@
   "plaene": 18
  },
  {
-  "schluessel": "kommone:422",
+  "schluessel": "kommone:416",
   "land": "BW",
-  "bereitsteller": "Gemeinde Stegen (über Komm.ONE)",
-  "herausgeber": "Gemeinde Stegen",
+  "bereitsteller": "Gemeinde Ratshausen (über Komm.ONE)",
+  "herausgeber": "Gemeinde Ratshausen",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -7156,18 +7180,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Schenkenzell (über Komm.ONE)",
   "herausgeber": "Gemeinde Schenkenzell",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 17
- },
- {
-  "schluessel": "kommone:416",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Ratshausen (über Komm.ONE)",
-  "herausgeber": "Gemeinde Ratshausen",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -7248,6 +7260,18 @@
   "plaene": 16
  },
  {
+  "schluessel": "kommone:436",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Schallstadt (über Komm.ONE)",
+  "herausgeber": "Gemeinde Schallstadt",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 16
+ },
+ {
   "schluessel": "kommone:492",
   "land": "BW",
   "bereitsteller": "Gemeinde Zaisenhausen (über Komm.ONE)",
@@ -7300,18 +7324,6 @@
   "land": "BW",
   "bereitsteller": "Stadt Rheinstetten (über Komm.ONE)",
   "herausgeber": "Stadt Rheinstetten",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 15
- },
- {
-  "schluessel": "kommone:436",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Schallstadt (über Komm.ONE)",
-  "herausgeber": "Gemeinde Schallstadt",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -7404,6 +7416,18 @@
   "plaene": 14
  },
  {
+  "schluessel": "kommone:541",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Hausen am Tann (über Komm.ONE)",
+  "herausgeber": "Gemeinde Hausen am Tann",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 14
+ },
+ {
   "schluessel": "kommone:657",
   "land": "BW",
   "bereitsteller": "Stadt Geisingen (über Komm.ONE)",
@@ -7468,18 +7492,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Zuzenhausen (über Komm.ONE)",
   "herausgeber": "Gemeinde Zuzenhausen",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 13
- },
- {
-  "schluessel": "kommone:541",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Hausen am Tann (über Komm.ONE)",
-  "herausgeber": "Gemeinde Hausen am Tann",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -7596,6 +7608,18 @@
   "plaene": 11
  },
  {
+  "schluessel": "kommone:249",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Dormettingen (über Komm.ONE)",
+  "herausgeber": "Gemeinde Dormettingen",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 11
+ },
+ {
   "schluessel": "kommone:320",
   "land": "BW",
   "bereitsteller": "Gemeinde Birkenfeld (über Komm.ONE)",
@@ -7668,6 +7692,18 @@
   "plaene": 11
  },
  {
+  "schluessel": "kommone:721",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Hausen ob Verena (über Komm.ONE)",
+  "herausgeber": "Gemeinde Hausen ob Verena",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 11
+ },
+ {
   "schluessel": "kommone:722",
   "land": "BW",
   "bereitsteller": "Gemeinde Mahlstetten (über Komm.ONE)",
@@ -7716,10 +7752,10 @@
   "plaene": 10
  },
  {
-  "schluessel": "kommone:249",
+  "schluessel": "kommone:442",
   "land": "BW",
-  "bereitsteller": "Gemeinde Dormettingen (über Komm.ONE)",
-  "herausgeber": "Gemeinde Dormettingen",
+  "bereitsteller": "Gemeinde Biederbach (über Komm.ONE)",
+  "herausgeber": "Gemeinde Biederbach",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -7728,10 +7764,10 @@
   "plaene": 10
  },
  {
-  "schluessel": "kommone:442",
+  "schluessel": "kommone:506",
   "land": "BW",
-  "bereitsteller": "Gemeinde Biederbach (über Komm.ONE)",
-  "herausgeber": "Gemeinde Biederbach",
+  "bereitsteller": "Gemeinde Adelberg (über Komm.ONE)",
+  "herausgeber": "Gemeinde Adelberg",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -7804,6 +7840,18 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Griesingen (über hale»connect)",
   "herausgeber": "Gemeinde Griesingen",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 9
+ },
+ {
+  "schluessel": "kommone:108.519aa035",
+  "land": "BW",
+  "bereitsteller": "Stadt Laichingen (über Komm.ONE)",
+  "herausgeber": "Stadt Laichingen",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -7896,18 +7944,6 @@
   "plaene": 9
  },
  {
-  "schluessel": "kommone:506",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Adelberg (über Komm.ONE)",
-  "herausgeber": "Gemeinde Adelberg",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 9
- },
- {
   "schluessel": "kommone:633.004c7987",
   "land": "BW",
   "bereitsteller": "Stadt Emmendingen (über Komm.ONE)",
@@ -7932,18 +7968,6 @@
   "plaene": 9
  },
  {
-  "schluessel": "kommone:721",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Hausen ob Verena (über Komm.ONE)",
-  "herausgeber": "Gemeinde Hausen ob Verena",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 9
- },
- {
   "schluessel": "kommone:801",
   "land": "BW",
   "bereitsteller": "Gemeinde Wittlingen (über Komm.ONE)",
@@ -7954,18 +7978,6 @@
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
   "plaene": 9
- },
- {
-  "schluessel": "kommone:108.519aa035",
-  "land": "BW",
-  "bereitsteller": "Stadt Laichingen (über Komm.ONE)",
-  "herausgeber": "Stadt Laichingen",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 8
  },
  {
   "schluessel": "kommone:221",
@@ -8068,6 +8080,18 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Bad Schönborn (über Komm.ONE)",
   "herausgeber": "Gemeinde Bad Schönborn",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 8
+ },
+ {
+  "schluessel": "kommone:576.cfe4b281",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Linkenheim-Hochstetten (über Komm.ONE)",
+  "herausgeber": "Gemeinde Linkenheim-Hochstetten",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -8220,18 +8244,6 @@
   "plaene": 7
  },
  {
-  "schluessel": "kommone:95",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Daisendorf (über Komm.ONE)",
-  "herausgeber": "Gemeinde Daisendorf",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 7
- },
- {
   "schluessel": "kommone:119",
   "land": "BW",
   "bereitsteller": "Gemeinde Dettingen unter Teck (über Komm.ONE)",
@@ -8272,6 +8284,18 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Stetten am Bodensee (über Komm.ONE)",
   "herausgeber": "Gemeinde Stetten am Bodensee",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 6
+ },
+ {
+  "schluessel": "kommone:378.728ddcc4",
+  "land": "BW",
+  "bereitsteller": "Stadt Oberderdingen (über Komm.ONE)",
+  "herausgeber": "Stadt Oberderdingen",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -8344,6 +8368,18 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Obermarchtal (über Komm.ONE)",
   "herausgeber": "Gemeinde Obermarchtal",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 5
+ },
+ {
+  "schluessel": "kommone:206.46ef6207",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Oberstadion (über Komm.ONE)",
+  "herausgeber": "Gemeinde Oberstadion",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -8460,10 +8496,10 @@
   "plaene": 4
  },
  {
-  "schluessel": "kommone:206.46ef6207",
+  "schluessel": "kommone:204.178eda3f",
   "land": "BW",
-  "bereitsteller": "Gemeinde Oberstadion (über Komm.ONE)",
-  "herausgeber": "Gemeinde Oberstadion",
+  "bereitsteller": "Stadt Munderkingen (über Komm.ONE)",
+  "herausgeber": "Stadt Munderkingen",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -8512,18 +8548,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Hagnau am Bodensee (über Komm.ONE)",
   "herausgeber": "Gemeinde Hagnau am Bodensee",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 4
- },
- {
-  "schluessel": "kommone:378.728ddcc4",
-  "land": "BW",
-  "bereitsteller": "Stadt Oberderdingen (über Komm.ONE)",
-  "herausgeber": "Stadt Oberderdingen",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -8596,18 +8620,6 @@
   "land": "BW",
   "bereitsteller": "Gemeinde Durlangen (über hale»connect)",
   "herausgeber": "Gemeinde Durlangen",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 3
- },
- {
-  "schluessel": "kommone:204.178eda3f",
-  "land": "BW",
-  "bereitsteller": "Stadt Munderkingen (über Komm.ONE)",
-  "herausgeber": "Stadt Munderkingen",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -8856,6 +8868,18 @@
   "plaene": 3
  },
  {
+  "schluessel": "kommone:91",
+  "land": "BW",
+  "bereitsteller": "Gemeinde Frickenhausen (über Komm.ONE)",
+  "herausgeber": "Gemeinde Frickenhausen",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 3
+ },
+ {
   "schluessel": "haleconnect:1355",
   "land": "BW",
   "bereitsteller": "Gemeinde Öpfingen (über hale»connect)",
@@ -9000,6 +9024,18 @@
   "plaene": 2
  },
  {
+  "schluessel": "kommone:405",
+  "land": "BW",
+  "bereitsteller": "Stadt Staufen im Breisgau (über Komm.ONE)",
+  "herausgeber": "Stadt Staufen im Breisgau",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 2
+ },
+ {
   "schluessel": "kommone:420",
   "land": "BW",
   "bereitsteller": "Gemeinde Ebringen (über Komm.ONE)",
@@ -9024,10 +9060,10 @@
   "plaene": 2
  },
  {
-  "schluessel": "kommone:554",
+  "schluessel": "kommone:540.25e7c0a9",
   "land": "BW",
-  "bereitsteller": "Gemeinde Oberboihingen (über Komm.ONE)",
-  "herausgeber": "Gemeinde Oberboihingen",
+  "bereitsteller": "Gemeinde Waldachtal (über Komm.ONE)",
+  "herausgeber": "Gemeinde Waldachtal",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -9036,10 +9072,10 @@
   "plaene": 2
  },
  {
-  "schluessel": "kommone:576.cfe4b281",
+  "schluessel": "kommone:554",
   "land": "BW",
-  "bereitsteller": "Gemeinde Linkenheim-Hochstetten (über Komm.ONE)",
-  "herausgeber": "Gemeinde Linkenheim-Hochstetten",
+  "bereitsteller": "Gemeinde Oberboihingen (über Komm.ONE)",
+  "herausgeber": "Gemeinde Oberboihingen",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -9132,10 +9168,10 @@
   "plaene": 2
  },
  {
-  "schluessel": "kommone:91",
+  "schluessel": "kommone:798.7bc73151",
   "land": "BW",
-  "bereitsteller": "Gemeinde Frickenhausen (über Komm.ONE)",
-  "herausgeber": "Gemeinde Frickenhausen",
+  "bereitsteller": "Gemeinde Salach (über Komm.ONE)",
+  "herausgeber": "Gemeinde Salach",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -9432,18 +9468,6 @@
   "plaene": 1
  },
  {
-  "schluessel": "kommone:405",
-  "land": "BW",
-  "bereitsteller": "Stadt Staufen im Breisgau (über Komm.ONE)",
-  "herausgeber": "Stadt Staufen im Breisgau",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 1
- },
- {
   "schluessel": "kommone:413",
   "land": "BW",
   "bereitsteller": "Gemeinde Hartheim am Rhein (über Komm.ONE)",
@@ -9472,18 +9496,6 @@
   "land": "BW",
   "bereitsteller": "Stadt Neuffen (über Komm.ONE)",
   "herausgeber": "Stadt Neuffen",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 1
- },
- {
-  "schluessel": "kommone:540.25e7c0a9",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Waldachtal (über Komm.ONE)",
-  "herausgeber": "Gemeinde Waldachtal",
   "lizenz": "keine-angabe",
   "lizenz_angegeben": "keine-angabe",
   "lizenz_url": "",
@@ -9624,16 +9636,16 @@
   "plaene": 1
  },
  {
-  "schluessel": "kommone:798.7bc73151",
-  "land": "BW",
-  "bereitsteller": "Gemeinde Salach (über Komm.ONE)",
-  "herausgeber": "Gemeinde Salach",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
+  "schluessel": "code:BY_DIPLANUNG",
+  "land": "BY",
+  "bereitsteller": "DiPlanung Bayern",
+  "herausgeber": "Bayern (DiPlanung)",
+  "lizenz": "cc-by-nd-4.0",
+  "lizenz_angegeben": "cc-by-nd-4.0",
+  "lizenz_url": "https://creativecommons.org/licenses/by-nd/4.0/deed.de",
+  "bearbeitung_erlaubt": false,
   "einschraenkung": null,
-  "plaene": 1
+  "plaene": 23161
  },
  {
   "schluessel": "land:BY_RIWA_SAMMELEBENE",
@@ -9645,19 +9657,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 20165
- },
- {
-  "schluessel": "code:BY_DIPLANUNG",
-  "land": "BY",
-  "bereitsteller": "DiPlanung Bayern",
-  "herausgeber": "Bayern (DiPlanung)",
-  "lizenz": "cc-by-nd-4.0",
-  "lizenz_angegeben": "cc-by-nd-4.0",
-  "lizenz_url": "https://creativecommons.org/licenses/by-nd/4.0/deed.de",
-  "bearbeitung_erlaubt": false,
-  "einschraenkung": null,
-  "plaene": 19048
+  "plaene": 20166
  },
  {
   "schluessel": "land:BY_RIWA_TRAUNSTEIN_LK",
@@ -9669,7 +9669,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 6498
+  "plaene": 6501
  },
  {
   "schluessel": "land:BY_RIWA_ROSENHEIM_LK",
@@ -9681,7 +9681,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 4908
+  "plaene": 4920
  },
  {
   "schluessel": "land:BY_RIWA_MUENCHEN_LK",
@@ -9717,7 +9717,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2733
+  "plaene": 2774
  },
  {
   "schluessel": "land:BY_STARNBERG",
@@ -9729,7 +9729,7 @@
   "lizenz_url": "https://creativecommons.org/licenses/by/4.0/deed.de",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2464
+  "plaene": 2461
  },
  {
   "schluessel": "land:BY_RIWA_ERDING_LK",
@@ -9741,7 +9741,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2442
+  "plaene": 2445
  },
  {
   "schluessel": "land:BY_RIWA_UNTERALLGAEU_LK",
@@ -9765,7 +9765,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2156
+  "plaene": 2158
  },
  {
   "schluessel": "adapter:muenchen",
@@ -9777,7 +9777,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1985
+  "plaene": 1987
  },
  {
   "schluessel": "land:BY_RIWA_ALTOETTING_LK",
@@ -9789,7 +9789,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1923
+  "plaene": 1922
  },
  {
   "schluessel": "land:BY_RIWA_OSTALLGAEU_LK",
@@ -9801,7 +9801,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1858
+  "plaene": 1866
  },
  {
   "schluessel": "land:BY_RIWA_ANSBACH_LK",
@@ -9813,7 +9813,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1848
+  "plaene": 1862
  },
  {
   "schluessel": "land:BY_RIWA_EBERSBERG_LK",
@@ -9825,7 +9825,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1745
+  "plaene": 1750
  },
  {
   "schluessel": "reg:135",
@@ -9837,7 +9837,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1688
+  "plaene": 1692
  },
  {
   "schluessel": "land:BY_RIWA_AICHACH_LK",
@@ -9849,7 +9849,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1680
+  "plaene": 1682
  },
  {
   "schluessel": "land:BY_SCHWANDORF",
@@ -9885,7 +9885,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1413
+  "plaene": 1415
  },
  {
   "schluessel": "land:BY_RIWA_ROTTAL_LK",
@@ -9897,7 +9897,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1254
+  "plaene": 1260
  },
  {
   "schluessel": "reg:2",
@@ -9921,7 +9921,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1172
+  "plaene": 1173
  },
  {
   "schluessel": "land:BY_RIWA_TOELZ_LK",
@@ -9933,7 +9933,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1063
+  "plaene": 1065
  },
  {
   "schluessel": "land:BY_RIWA_WUNSIEDEL_LK",
@@ -9993,7 +9993,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 782
+  "plaene": 783
  },
  {
   "schluessel": "stadt:PASSAU",
@@ -10029,7 +10029,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 580
+  "plaene": 581
  },
  {
   "schluessel": "reg:120",
@@ -10077,7 +10077,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 482
+  "plaene": 481
  },
  {
   "schluessel": "land:BY_RIWA_ANSBACH_GD",
@@ -10089,7 +10089,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 438
+  "plaene": 440
  },
  {
   "schluessel": "land:BY_RIWA_INGOLSTADT_GD",
@@ -10113,7 +10113,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "nicht_kommerziell",
-  "plaene": 337
+  "plaene": 335
  },
  {
   "schluessel": "land:BY_RIWA_LANDAU_GD",
@@ -10233,7 +10233,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 113
+  "plaene": 114
  },
  {
   "schluessel": "land:BY_RIWA_ZUSMARSHAUSEN_GD",
@@ -10245,7 +10245,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 93
+  "plaene": 92
  },
  {
   "schluessel": "land:BY_RIWA_HENGERSBERG_GD",
@@ -10282,6 +10282,18 @@
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
   "plaene": 73
+ },
+ {
+  "schluessel": "adapter:bayern_landesdienst_fein",
+  "land": "BY",
+  "bereitsteller": "Bauleitpläne Bayern",
+  "herausgeber": "LDBV — Bauleitpläne Bayern (Umringe)",
+  "lizenz": "cc-by-nd-3.0-de",
+  "lizenz_angegeben": "cc-by-nd-3.0-de",
+  "lizenz_url": "https://creativecommons.org/licenses/by-nd/3.0/de/",
+  "bearbeitung_erlaubt": false,
+  "einschraenkung": null,
+  "plaene": 59
  },
  {
   "schluessel": "land:BY_RIWA_HEINERSREUTH_GD",
@@ -10353,7 +10365,7 @@
   "lizenz_url": "https://creativecommons.org/licenses/by-nd/4.0/deed.de",
   "bearbeitung_erlaubt": false,
   "einschraenkung": null,
-  "plaene": 6
+  "plaene": 5
  },
  {
   "schluessel": "stadt:ASCHAFFENBURG",
@@ -10377,7 +10389,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1486
+  "plaene": 1489
  },
  {
   "schluessel": "land:HB_BHV",
@@ -10401,7 +10413,7 @@
   "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2588
+  "plaene": 2596
  },
  {
   "schluessel": "reg:31",
@@ -10497,7 +10509,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 540
+  "plaene": 542
  },
  {
   "schluessel": "reg:30",
@@ -10641,7 +10653,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "nicht_kommerziell",
-  "plaene": 179
+  "plaene": 180
  },
  {
   "schluessel": "land:HE_GDI_HOFHEIM",
@@ -10668,18 +10680,6 @@
   "plaene": 171
  },
  {
-  "schluessel": "land:HE_GDI_HANAU",
-  "land": "HE",
-  "bereitsteller": "Stadt Hanau (dl-de/by-2-0)",
-  "herausgeber": "Stadt Hanau",
-  "lizenz": "dl-de/by-2-0",
-  "lizenz_angegeben": "dl-de/by-2-0",
-  "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 167
- },
- {
   "schluessel": "land:HE_NORDHESSEN_SWS",
   "land": "HE",
   "bereitsteller": "Schwalmstadt (GDI-Nordhessen)",
@@ -10689,6 +10689,18 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "nicht_kommerziell",
+  "plaene": 168
+ },
+ {
+  "schluessel": "land:HE_GDI_HANAU",
+  "land": "HE",
+  "bereitsteller": "Stadt Hanau (dl-de/by-2-0)",
+  "herausgeber": "Stadt Hanau",
+  "lizenz": "dl-de/by-2-0",
+  "lizenz_angegeben": "dl-de/by-2-0",
+  "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
   "plaene": 167
  },
  {
@@ -10726,6 +10738,18 @@
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
   "plaene": 148
+ },
+ {
+  "schluessel": "land:HE_NORDHESSEN_WIL",
+  "land": "HE",
+  "bereitsteller": "Willingen (Upland) (GDI-Nordhessen)",
+  "herausgeber": "Willingen (Upland) (GDI-Nordhessen)",
+  "lizenz": "amtliches-werk",
+  "lizenz_angegeben": "nicht-kommerziell",
+  "lizenz_url": null,
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": "nicht_kommerziell",
+  "plaene": 143
  },
  {
   "schluessel": "land:HE_VB_SCHOTTEN",
@@ -10822,18 +10846,6 @@
   "bearbeitung_erlaubt": true,
   "einschraenkung": "nicht_kommerziell",
   "plaene": 125
- },
- {
-  "schluessel": "land:HE_NORDHESSEN_WIL",
-  "land": "HE",
-  "bereitsteller": "Willingen (Upland) (GDI-Nordhessen)",
-  "herausgeber": "Willingen (Upland) (GDI-Nordhessen)",
-  "lizenz": "amtliches-werk",
-  "lizenz_angegeben": "nicht-kommerziell",
-  "lizenz_url": null,
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": "nicht_kommerziell",
-  "plaene": 122
  },
  {
   "schluessel": "land:HE_VB_MUECKE",
@@ -11037,7 +11049,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "nicht_kommerziell",
-  "plaene": 93
+  "plaene": 94
  },
  {
   "schluessel": "land:HE_MARBURG_BIEDENKOPF_06534008",
@@ -11292,6 +11304,18 @@
   "plaene": 71
  },
  {
+  "schluessel": "land:HE_VB_GREBENHAIN",
+  "land": "HE",
+  "bereitsteller": "Grebenhain, Geoportal Vogelsberg",
+  "herausgeber": "Grebenhain (Geoportal Vogelsberg)",
+  "lizenz": "cc0-1.0",
+  "lizenz_angegeben": "cc0-1.0",
+  "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 71
+ },
+ {
   "schluessel": "land:HE_NORDHESSEN_DIS",
   "land": "HE",
   "bereitsteller": "Diemelsee (GDI-Nordhessen)",
@@ -11508,6 +11532,18 @@
   "plaene": 56
  },
  {
+  "schluessel": "land:HE_NORDHESSEN_GXH",
+  "land": "HE",
+  "bereitsteller": "Guxhagen (GDI-Nordhessen)",
+  "herausgeber": "Guxhagen (GDI-Nordhessen)",
+  "lizenz": "amtliches-werk",
+  "lizenz_angegeben": "nicht-kommerziell",
+  "lizenz_url": null,
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": "nicht_kommerziell",
+  "plaene": 56
+ },
+ {
   "schluessel": "land:HE_NORDHESSEN_VHL",
   "land": "HE",
   "bereitsteller": "Vöhl (GDI-Nordhessen)",
@@ -11536,18 +11572,6 @@
   "land": "HE",
   "bereitsteller": "Burgwald /Frankenberg (GDI-Nordhessen)",
   "herausgeber": "Burgwald /Frankenberg (GDI-Nordhessen)",
-  "lizenz": "amtliches-werk",
-  "lizenz_angegeben": "nicht-kommerziell",
-  "lizenz_url": null,
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": "nicht_kommerziell",
-  "plaene": 55
- },
- {
-  "schluessel": "land:HE_NORDHESSEN_GXH",
-  "land": "HE",
-  "bereitsteller": "Guxhagen (GDI-Nordhessen)",
-  "herausgeber": "Guxhagen (GDI-Nordhessen)",
   "lizenz": "amtliches-werk",
   "lizenz_angegeben": "nicht-kommerziell",
   "lizenz_url": null,
@@ -11599,18 +11623,6 @@
   "lizenz": "dl-de/by-2-0",
   "lizenz_angegeben": "dl-de/by-2-0",
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 51
- },
- {
-  "schluessel": "land:HE_VB_GREBENHAIN",
-  "land": "HE",
-  "bereitsteller": "Grebenhain, Geoportal Vogelsberg",
-  "herausgeber": "Grebenhain (Geoportal Vogelsberg)",
-  "lizenz": "cc0-1.0",
-  "lizenz_angegeben": "cc0-1.0",
-  "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
   "plaene": 51
@@ -11760,6 +11772,18 @@
   "plaene": 48
  },
  {
+  "schluessel": "land:HE_VB_GREBENAU",
+  "land": "HE",
+  "bereitsteller": "Grebenau, Geoportal Vogelsberg",
+  "herausgeber": "Grebenau (Geoportal Vogelsberg)",
+  "lizenz": "cc0-1.0",
+  "lizenz_angegeben": "cc0-1.0",
+  "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 48
+ },
+ {
   "schluessel": "land:HE_NORDHESSEN_HAT",
   "land": "HE",
   "bereitsteller": "Haunetal (GDI-Nordhessen)",
@@ -11781,18 +11805,6 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "nicht_kommerziell",
-  "plaene": 47
- },
- {
-  "schluessel": "land:HE_VB_GREBENAU",
-  "land": "HE",
-  "bereitsteller": "Grebenau, Geoportal Vogelsberg",
-  "herausgeber": "Grebenau (Geoportal Vogelsberg)",
-  "lizenz": "cc0-1.0",
-  "lizenz_angegeben": "cc0-1.0",
-  "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
   "plaene": 47
  },
  {
@@ -11940,6 +11952,18 @@
   "plaene": 36
  },
  {
+  "schluessel": "land:HE_VB_ROMROD",
+  "land": "HE",
+  "bereitsteller": "Romrod, Geoportal Vogelsberg",
+  "herausgeber": "Romrod (Geoportal Vogelsberg)",
+  "lizenz": "cc0-1.0",
+  "lizenz_angegeben": "cc0-1.0",
+  "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 36
+ },
+ {
   "schluessel": "land:HE_NORDHESSEN_BRH",
   "land": "HE",
   "bereitsteller": "Breitenbach am Herzberg (GDI-Nordhessen)",
@@ -11980,18 +12004,6 @@
   "land": "HE",
   "bereitsteller": "Antrifttal, Geoportal Vogelsberg",
   "herausgeber": "Antrifttal (Geoportal Vogelsberg)",
-  "lizenz": "cc0-1.0",
-  "lizenz_angegeben": "cc0-1.0",
-  "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 34
- },
- {
-  "schluessel": "land:HE_VB_ROMROD",
-  "land": "HE",
-  "bereitsteller": "Romrod, Geoportal Vogelsberg",
-  "herausgeber": "Romrod (Geoportal Vogelsberg)",
   "lizenz": "cc0-1.0",
   "lizenz_angegeben": "cc0-1.0",
   "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/deed.de",
@@ -12321,7 +12333,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 9307
+  "plaene": 9359
  },
  {
   "schluessel": "land:NI_RIWA_VIANOVIS",
@@ -12333,7 +12345,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "genehmigung",
-  "plaene": 6195
+  "plaene": 6209
  },
  {
   "schluessel": "land:NI_OSNABRUECK_KREIS",
@@ -12345,7 +12357,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2466
+  "plaene": 2474
  },
  {
   "schluessel": "adapter:cuxhaven_kreis",
@@ -12381,7 +12393,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2188
+  "plaene": 2191
  },
  {
   "schluessel": "land:NI_DIEPHOLZ",
@@ -12393,7 +12405,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2179
+  "plaene": 2185
  },
  {
   "schluessel": "land:NI_ROTENBURG_MRH",
@@ -12417,7 +12429,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1954
+  "plaene": 1955
  },
  {
   "schluessel": "land:NI_AURICH",
@@ -12489,7 +12501,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1107
+  "plaene": 1111
  },
  {
   "schluessel": "land:NI_WOLFENBUETTEL",
@@ -12585,7 +12597,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 640
+  "plaene": 638
  },
  {
   "schluessel": "stadt:MEPPEN",
@@ -12597,7 +12609,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 618
+  "plaene": 619
  },
  {
   "schluessel": "land:NI_LUECHOW_DANNENBERG",
@@ -12609,7 +12621,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 607
+  "plaene": 614
  },
  {
   "schluessel": "land:NI_HILDESHEIM",
@@ -12657,7 +12669,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 523
+  "plaene": 525
  },
  {
   "schluessel": "reg:64",
@@ -12669,7 +12681,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 503
+  "plaene": 504
  },
  {
   "schluessel": "land:NI_GOSLAR",
@@ -12765,7 +12777,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 349
+  "plaene": 350
  },
  {
   "schluessel": "reg:13",
@@ -12825,7 +12837,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 322
+  "plaene": 323
  },
  {
   "schluessel": "stadt:PAPENBURG_AENDERUNGEN",
@@ -12849,7 +12861,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 311
+  "plaene": 313
  },
  {
   "schluessel": "govconnect:org.68.6cd7dae6",
@@ -13005,7 +13017,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/zero-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 223
+  "plaene": 233
  },
  {
   "schluessel": "govconnect:org.62.12109ae9",
@@ -13092,18 +13104,6 @@
   "plaene": 183
  },
  {
-  "schluessel": "land:NI_ILSEDE",
-  "land": "NI",
-  "bereitsteller": "Gemeinde Ilsede",
-  "herausgeber": "Gemeinde Ilsede",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 182
- },
- {
   "schluessel": "land:NI_LUENEBURG_SAMTGEMEINDE_BARDOWICK",
   "land": "NI",
   "bereitsteller": "Samtgemeinde Bardowick (Geoportal Landkreis Lüneburg)",
@@ -13113,6 +13113,18 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "nicht_kommerziell",
+  "plaene": 183
+ },
+ {
+  "schluessel": "land:NI_ILSEDE",
+  "land": "NI",
+  "bereitsteller": "Gemeinde Ilsede",
+  "herausgeber": "Gemeinde Ilsede",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
   "plaene": 182
  },
  {
@@ -13185,7 +13197,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 165
+  "plaene": 168
  },
  {
   "schluessel": "land:NI_MUNSTER",
@@ -13200,6 +13212,18 @@
   "plaene": 160
  },
  {
+  "schluessel": "land:NI_GROSSEFEHN",
+  "land": "NI",
+  "bereitsteller": "Gemeinde Großefehn",
+  "herausgeber": "Gemeinde Großefehn",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 159
+ },
+ {
   "schluessel": "govconnect:org.100.9d168fa1",
   "land": "NI",
   "bereitsteller": "Gemeinde Hatten (über GovConnect)",
@@ -13212,6 +13236,18 @@
   "plaene": 156
  },
  {
+  "schluessel": "govconnect:org.110.3bcaba1f",
+  "land": "NI",
+  "bereitsteller": "Samtgemeinde Harpstedt (über GovConnect)",
+  "herausgeber": "Samtgemeinde Harpstedt",
+  "lizenz": "dl-de/zero-2-0",
+  "lizenz_angegeben": "dl-de/zero-2-0",
+  "lizenz_url": "https://www.govdata.de/dl-de/zero-2-0",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 155
+ },
+ {
   "schluessel": "land:NI_LUENEBURG_SAMTGEMEINDE_ILMENAU",
   "land": "NI",
   "bereitsteller": "Samtgemeinde Ilmenau (Geoportal Landkreis Lüneburg)",
@@ -13222,18 +13258,6 @@
   "bearbeitung_erlaubt": true,
   "einschraenkung": "nicht_kommerziell",
   "plaene": 154
- },
- {
-  "schluessel": "govconnect:org.110.3bcaba1f",
-  "land": "NI",
-  "bereitsteller": "Samtgemeinde Harpstedt (über GovConnect)",
-  "herausgeber": "Samtgemeinde Harpstedt",
-  "lizenz": "dl-de/zero-2-0",
-  "lizenz_angegeben": "dl-de/zero-2-0",
-  "lizenz_url": "https://www.govdata.de/dl-de/zero-2-0",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 153
  },
  {
   "schluessel": "govconnect:org.111.1986d73c",
@@ -13284,18 +13308,6 @@
   "plaene": 141
  },
  {
-  "schluessel": "land:NI_GROSSEFEHN",
-  "land": "NI",
-  "bereitsteller": "Gemeinde Großefehn",
-  "herausgeber": "Gemeinde Großefehn",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 130
- },
- {
   "schluessel": "reg:52",
   "land": "NI",
   "bereitsteller": "Nienburg (Weser)",
@@ -13305,7 +13317,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 129
+  "plaene": 130
  },
  {
   "schluessel": "adapter:nolis_achim",
@@ -13341,7 +13353,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "nicht_kommerziell",
-  "plaene": 112
+  "plaene": 113
  },
  {
   "schluessel": "land:NI_LUENEBURG_SAMTGEMEINDE_OSTHEIDE",
@@ -13368,18 +13380,6 @@
   "plaene": 108
  },
  {
-  "schluessel": "govconnect:org.65.d0edd773",
-  "land": "NI",
-  "bereitsteller": "Samtgemeinde Nord-Elm (über GovConnect)",
-  "herausgeber": "Samtgemeinde Nord-Elm",
-  "lizenz": "dl-de/zero-2-0",
-  "lizenz_angegeben": "dl-de/zero-2-0",
-  "lizenz_url": "https://www.govdata.de/dl-de/zero-2-0",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 100
- },
- {
   "schluessel": "land:NI_HEIDEKREIS_SATZUNGEN",
   "land": "NI",
   "bereitsteller": "Landkreis Heidekreis (CC BY 4.0)",
@@ -13387,6 +13387,18 @@
   "lizenz": "cc-by-4.0",
   "lizenz_angegeben": "cc-by-4.0",
   "lizenz_url": "https://creativecommons.org/licenses/by/4.0/deed.de",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 101
+ },
+ {
+  "schluessel": "govconnect:org.65.d0edd773",
+  "land": "NI",
+  "bereitsteller": "Samtgemeinde Nord-Elm (über GovConnect)",
+  "herausgeber": "Samtgemeinde Nord-Elm",
+  "lizenz": "dl-de/zero-2-0",
+  "lizenz_angegeben": "dl-de/zero-2-0",
+  "lizenz_url": "https://www.govdata.de/dl-de/zero-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
   "plaene": 100
@@ -13557,7 +13569,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 62580
+  "plaene": 66210
  },
  {
   "schluessel": "land:NW_SATZUNGEN",
@@ -13569,7 +13581,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2275
+  "plaene": 2419
  },
  {
   "schluessel": "stadt:DUESSELDORF",
@@ -13581,7 +13593,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 1986
+  "plaene": 1987
  },
  {
   "schluessel": "land:NW_LIPPE",
@@ -13617,7 +13629,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "lizenz_unklar",
-  "plaene": 932
+  "plaene": 933
  },
  {
   "schluessel": "stadt:GUETERSLOH_BESTAND",
@@ -13641,7 +13653,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 884
+  "plaene": 885
  },
  {
   "schluessel": "land:NW_STEINFURT",
@@ -13653,7 +13665,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 779
+  "plaene": 795
  },
  {
   "schluessel": "stadt:WUPPERTAL",
@@ -13701,7 +13713,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 563
+  "plaene": 564
  },
  {
   "schluessel": "stadt:TELGTE",
@@ -13749,7 +13761,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 312
+  "plaene": 313
  },
  {
   "schluessel": "adapter:siegburg",
@@ -13821,7 +13833,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 221
+  "plaene": 225
  },
  {
   "schluessel": "stadt:ERFTSTADT",
@@ -13845,7 +13857,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 209
+  "plaene": 210
  },
  {
   "schluessel": "stadt:LEVERKUSEN",
@@ -13905,7 +13917,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 166
+  "plaene": 168
  },
  {
   "schluessel": "adapter:nolis_rhede",
@@ -13944,6 +13956,18 @@
   "plaene": 130
  },
  {
+  "schluessel": "stadt:GANGELT",
+  "land": "NW",
+  "bereitsteller": "Gemeinde Gangelt",
+  "herausgeber": "Gemeinde Gangelt",
+  "lizenz": "keine-angabe",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": "",
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": null,
+  "plaene": 129
+ },
+ {
   "schluessel": "stadt:WASSENBERG",
   "land": "NW",
   "bereitsteller": "Stadt Wassenberg",
@@ -13956,18 +13980,6 @@
   "plaene": 129
  },
  {
-  "schluessel": "stadt:GANGELT",
-  "land": "NW",
-  "bereitsteller": "Gemeinde Gangelt",
-  "herausgeber": "Gemeinde Gangelt",
-  "lizenz": "keine-angabe",
-  "lizenz_angegeben": "keine-angabe",
-  "lizenz_url": "",
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": null,
-  "plaene": 127
- },
- {
   "schluessel": "stadt:KAMEN",
   "land": "NW",
   "bereitsteller": "Stadt Kamen",
@@ -13977,19 +13989,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 124
- },
- {
-  "schluessel": "land:NW_BORKEN_RAESFELD",
-  "land": "NW",
-  "bereitsteller": "© Kreis Borken, Fachbereich Geoinformation und Liegenschaftskataster",
-  "herausgeber": "Kreis Borken, Fachbereich Geoinformation und Liegenschaftskataster",
-  "lizenz": "amtliches-werk",
-  "lizenz_angegeben": "genehmigungspflichtig",
-  "lizenz_url": null,
-  "bearbeitung_erlaubt": true,
-  "einschraenkung": "genehmigung",
-  "plaene": 123
+  "plaene": 125
  },
  {
   "schluessel": "stadt:WARSTEIN",
@@ -14001,7 +14001,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 115
+  "plaene": 114
  },
  {
   "schluessel": "stadt:STEINHAGEN",
@@ -14049,7 +14049,19 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 81
+  "plaene": 82
+ },
+ {
+  "schluessel": "land:NW_BORKEN_RAESFELD",
+  "land": "NW",
+  "bereitsteller": "© Kreis Borken, Fachbereich Geoinformation und Liegenschaftskataster",
+  "herausgeber": "Kreis Borken, Fachbereich Geoinformation und Liegenschaftskataster",
+  "lizenz": "amtliches-werk",
+  "lizenz_angegeben": "genehmigungspflichtig",
+  "lizenz_url": null,
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": "genehmigung",
+  "plaene": 31
  },
  {
   "schluessel": "stadt:LEVERKUSEN_VEP",
@@ -14085,7 +14097,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "lizenz_unklar",
-  "plaene": 14265
+  "plaene": 14307
  },
  {
   "schluessel": "adapter:bad_kreuznach",
@@ -14097,7 +14109,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2108
+  "plaene": 2111
  },
  {
   "schluessel": "land:RP_MAINZ_BINGEN",
@@ -14109,7 +14121,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 2015
+  "plaene": 2016
  },
  {
   "schluessel": "stadt:TRIER",
@@ -14145,7 +14157,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 205
+  "plaene": 207
  },
  {
   "schluessel": "vg:RENGSDORF_WALDBREITBACH",
@@ -14169,7 +14181,7 @@
   "lizenz_url": "https://creativecommons.org/licenses/by/3.0/de/",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 129
+  "plaene": 128
  },
  {
   "schluessel": "stadt:LANDAU_PFALZ",
@@ -14193,7 +14205,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "genehmigung",
-  "plaene": 3176
+  "plaene": 3196
  },
  {
   "schluessel": "land:SH_OSTHOLSTEIN",
@@ -14205,7 +14217,31 @@
   "lizenz_url": "https://creativecommons.org/licenses/by-nd/4.0/deed.de",
   "bearbeitung_erlaubt": false,
   "einschraenkung": null,
-  "plaene": 2766
+  "plaene": 2775
+ },
+ {
+  "schluessel": "land:SH_SEGEBERG",
+  "land": "SH",
+  "bereitsteller": "Kreis Segeberg",
+  "herausgeber": "Kreis Segeberg",
+  "lizenz": "amtliches-werk",
+  "lizenz_angegeben": "keine-angabe",
+  "lizenz_url": null,
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": "lizenz_unklar",
+  "plaene": 2691
+ },
+ {
+  "schluessel": "land:SH_STORMARN",
+  "land": "SH",
+  "bereitsteller": "Kreis Stormarn (cc-by-nd-4.0)",
+  "herausgeber": "Kreis Stormarn",
+  "lizenz": "amtliches-werk",
+  "lizenz_angegeben": "cc-by-nd-4.0",
+  "lizenz_url": null,
+  "bearbeitung_erlaubt": true,
+  "einschraenkung": "lizenz_unklar",
+  "plaene": 2539
  },
  {
   "schluessel": "land:SH_SCHLESWIG_FLENSBURG",
@@ -14241,7 +14277,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "lizenz_unklar",
-  "plaene": 1224
+  "plaene": 1230
  },
  {
   "schluessel": "land:SH_STEINBURG_MRH",
@@ -14277,7 +14313,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 375
+  "plaene": 373
  },
  {
   "schluessel": "land:SH_NORDERSTEDT",
@@ -14745,7 +14781,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 7290
+  "plaene": 7320
  },
  {
   "schluessel": "land:SN_RAPIS_PLANUNG",
@@ -14757,7 +14793,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 692
+  "plaene": 690
  },
  {
   "schluessel": "stadt:LEIPZIG",
@@ -14769,7 +14805,7 @@
   "lizenz_url": "https://www.govdata.de/dl-de/by-2-0",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 402
+  "plaene": 401
  },
  {
   "schluessel": "land:SN_RAPIS_SATZUNGEN",
@@ -14805,7 +14841,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 125
+  "plaene": 120
  },
  {
   "schluessel": "stadt:DRESDEN_SATZUNGEN",
@@ -14853,7 +14889,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "lizenz_unklar",
-  "plaene": 5560
+  "plaene": 5603
  },
  {
   "schluessel": "code:ST",
@@ -14865,7 +14901,7 @@
   "lizenz_url": null,
   "bearbeitung_erlaubt": true,
   "einschraenkung": "lizenz_unklar",
-  "plaene": 2487
+  "plaene": 2562
  },
  {
   "schluessel": "land:ST_ALTMARK",
@@ -14877,7 +14913,7 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 236
+  "plaene": 239
  },
  {
   "schluessel": "code:TH",
@@ -14889,6 +14925,6 @@
   "lizenz_url": "",
   "bearbeitung_erlaubt": true,
   "einschraenkung": null,
-  "plaene": 6355
+  "plaene": 6385
  }
 ]
